@@ -1,0 +1,1360 @@
+-------------------------------------
+Translated Report (Full Report Below)
+-------------------------------------
+Process:             eglantine [48411]
+Path:                /Applications/eglantine.app/Contents/MacOS/eglantine
+Identifier:          com.yuzu-emu.yuzu
+Version:              ()
+Code Type:           ARM-64 (Native)
+Role:                Foreground
+Parent Process:      launchd [1]
+Coalition:           com.yuzu-emu.yuzu [30666]
+User ID:             501
+
+Date/Time:           2026-12-11 17:50:28.6995 +0100
+Launch Time:         2026-12-11 17:50:00.2314 +0100
+Hardware Model:      MacBookPro18,3
+OS Version:          macOS 27.2.1 (26B131)
+Release Type:        User
+
+Crash Reporter Key:  D959150A-0BDF-60D5-0FA0-BE1E341EEBF0
+Incident Identifier: 86B9D14A-418B-46A3-B946-6976B694FC9C
+
+Sleep/Wake UUID:       C0DC35C7-3A00-4627-9CA5-3E52AC864928
+
+Time Awake Since Boot: 290000 seconds
+Time Since Wake:       674 seconds
+
+System Integrity Protection: enabled
+
+Triggered by Thread: 0, Dispatch Queue: com.apple.main-thread
+
+Exception Type:    EXC_BAD_ACCESS (SIGSEGV)
+Exception Subtype: KERN_INVALID_ADDRESS at 0x0000007fe4744030
+Exception Codes:   0x0000000000000001, 0x0000007fe4744030
+
+Termination Reason:  Namespace SIGNAL, Code 11, Segmentation fault: 11
+Terminating Process: exc handler [48411]
+
+
+VM Region Info: 0x7fe4744030 is not in any region.  
+      REGION TYPE                    START - END         [ VSIZE] PRT/MAX SHRMOD  REGION DETAIL
+      UNUSED SPACE AT START
+--->  
+      UNUSED SPACE AT END
+
+Thread 0 Crashed::  Dispatch queue: com.apple.main-thread
+0   eglantine                     	       0x104f8e418 Kernel::KLightLock::Lock() + 16
+1   eglantine                     	       0x104faf5cc Kernel::KProcess::Terminate(Kernel::KernelCore&) + 44
+2   eglantine                     	       0x1052084fc Service::Process::Finalize() + 60
+3   eglantine                     	       0x104e68988 0x104914000 + 5589384
+4   eglantine                     	       0x104e6861c Core::System::Load(Core::Frontend::EmuWindow&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, Service::AM::FrontendAppletParameters&) + 192
+5   eglantine                     	       0x104b405b8 MainWindow::LoadROM(QString const&, Service::AM::FrontendAppletParameters) + 916
+6   eglantine                     	       0x104b298dc MainWindow::BootGame(QString const&, Service::AM::FrontendAppletParameters, StartGameType, bool) + 2796
+7   eglantine                     	       0x104b3365c MainWindow::OnGameListLoadFile(QString, unsigned long long) + 52
+8   eglantine                     	       0x104b7a700 0x104914000 + 2516736
+9   eglantine                     	       0x104b7a658 0x104914000 + 2516568
+10  QtCore                        	       0x10afe088c 0x10af14000 + 837772
+11  eglantine                     	       0x10492ab04 GameList::GameChosen(QString const&, unsigned long long) + 60
+12  eglantine                     	       0x104a67cbc GameList::ValidateEntry(QModelIndex const&) + 844
+13  eglantine                     	       0x104a6f620 0x104914000 + 1422880
+14  QtCore                        	       0x10afe088c 0x10af14000 + 837772
+15  QtCore                        	       0x10afe088c 0x10af14000 + 837772
+16  QtWidgets                     	       0x10aaa43f0 0x10a9c0000 + 934896
+17  QtWidgets                     	       0x10aaa4268 0x10a9c0000 + 934504
+18  QtWidgets                     	       0x10aaa5020 QAbstractButton::mouseReleaseEvent(QMouseEvent*) + 228
+19  QtWidgets                     	       0x10aa0e8a4 QWidget::event(QEvent*) + 2852
+20  QtWidgets                     	       0x10a9cbd8c QApplicationPrivate::notify_helper(QObject*, QEvent*) + 252
+21  QtWidgets                     	       0x10a9cdd64 QApplication::notify(QObject*, QEvent*) + 4624
+22  QtCore                        	       0x10af9ed44 QCoreApplication::notifyInternal2(QObject*, QEvent*) + 208
+23  QtWidgets                     	       0x10a9cc3c4 QApplicationPrivate::sendMouseEvent(QWidget*, QMouseEvent*, QWidget*, QWidget*, QWidget**, QPointer<QWidget>&, bool, bool) + 960
+24  QtWidgets                     	       0x10aa21f58 0x10a9c0000 + 401240
+25  QtWidgets                     	       0x10aa21264 0x10a9c0000 + 397924
+26  QtWidgets                     	       0x10a9cbd8c QApplicationPrivate::notify_helper(QObject*, QEvent*) + 252
+27  QtWidgets                     	       0x10a9ccd4c QApplication::notify(QObject*, QEvent*) + 504
+28  QtCore                        	       0x10af9ed44 QCoreApplication::notifyInternal2(QObject*, QEvent*) + 208
+29  QtGui                         	       0x10b553c24 QGuiApplicationPrivate::processMouseEvent(QWindowSystemInterfacePrivate::MouseEvent*) + 1664
+30  QtGui                         	       0x10b5a93dc QWindowSystemInterface::sendWindowSystemEvents(QFlags<QEventLoop::ProcessEventsFlag>) + 132
+31  libqcocoa.dylib               	       0x10da02b74 0x10d9ec000 + 93044
+32  CoreFoundation                	       0x18b395920 __CFRUNLOOP_IS_CALLING_OUT_TO_A_SOURCE0_PERFORM_FUNCTION__ + 28
+33  CoreFoundation                	       0x18b3958b4 __CFRunLoopDoSource0 + 224
+34  CoreFoundation                	       0x18b395650 __CFRunLoopDoSources0 + 332
+35  CoreFoundation                	       0x18b3941bc __CFRunLoopRun + 832
+36  CoreFoundation                	       0x18b46ec10 _CFRunLoopRunSpecificWithOptions + 536
+37  HIToolbox                     	       0x195b4c5e0 RunCurrentEventLoopInMode + 320
+38  HIToolbox                     	       0x195b4f96c ReceiveNextEventCommon + 492
+39  HIToolbox                     	       0x195cd5db8 _BlockUntilNextEventMatchingListInMode + 48
+40  AppKit                        	       0x1913808c0 _DPSBlockUntilNextEventMatchingListInMode + 292
+41  AppKit                        	       0x19103f59c _DPSNextEvent + 576
+42  AppKit                        	       0x1917d65f8 -[NSApplication(NSEventRouting) _nextEventMatchingEventMask:untilDate:inMode:dequeue:] + 832
+43  AppKit                        	       0x1917d60e8 -[NSApplication(NSEventRouting) nextEventMatchingMask:untilDate:inMode:dequeue:] + 344
+44  AppKit                        	       0x191032920 -[NSApplication run] + 396
+45  libqcocoa.dylib               	       0x10da00c74 0x10d9ec000 + 85108
+46  QtCore                        	       0x10afa6530 QEventLoop::exec(QFlags<QEventLoop::ProcessEventsFlag>) + 484
+47  QtCore                        	       0x10af9f35c QCoreApplication::exec() + 220
+48  eglantine                     	       0x104a94388 main + 1872
+49  dyld                          	       0x1870fcd7c start + 6652
+
+Thread 1:
+
+Thread 2:
+
+Thread 3:: com.apple.NSEventThread
+0   libsystem_kernel.dylib        	       0x18718bc20 mach_msg2_trap + 8
+1   libsystem_kernel.dylib        	       0x18719e8e0 mach_msg2_internal + 76
+2   libsystem_kernel.dylib        	       0x187194a28 mach_msg_overwrite + 480
+3   libsystem_kernel.dylib        	       0x18718bfac mach_msg + 24
+4   CoreFoundation                	       0x18b395ac8 __CFRunLoopServiceMachPort + 160
+5   CoreFoundation                	       0x18b394310 __CFRunLoopRun + 1172
+6   CoreFoundation                	       0x18b46ec10 _CFRunLoopRunSpecificWithOptions + 536
+7   AppKit                        	       0x191163554 _NSEventThread + 152
+8   libsystem_pthread.dylib       	       0x1871d0ce4 _pthread_start + 136
+9   libsystem_pthread.dylib       	       0x1871cbcd0 thread_start + 8
+
+Thread 4:: KWorkerTaskManager
+0   libsystem_kernel.dylib        	       0x18718f50c __psynch_cvwait + 8
+1   libsystem_pthread.dylib       	       0x1871d11b4 _pthread_cond_wait + 980
+2   libc++.1.dylib                	       0x18c1a97bc std::__1::condition_variable::wait(std::__1::unique_lock<std::__1::mutex>&) + 32
+3   eglantine                     	       0x104fca558 0x104914000 + 7038296
+4   eglantine                     	       0x104fca30c 0x104914000 + 7037708
+5   eglantine                     	       0x104fca17c 0x104914000 + 7037308
+6   libsystem_pthread.dylib       	       0x1871d0ce4 _pthread_start + 136
+7   libsystem_pthread.dylib       	       0x1871cbcd0 thread_start + 8
+
+Thread 5:
+0   libsystem_kernel.dylib        	       0x18718f50c __psynch_cvwait + 8
+1   libsystem_pthread.dylib       	       0x1871d11b4 _pthread_cond_wait + 980
+2   libc++.1.dylib                	       0x18c1a9854 std::__1::condition_variable::__do_timed_wait(std::__1::unique_lock<std::__1::mutex>&, std::__1::chrono::time_point<std::__1::chrono::system_clock, std::__1::chrono::duration<long long, std::__1::ratio<1l, 1000000000l>>>) + 104
+3   eglantine                     	       0x10586a36c DiscordRPC::Ipc::Client::Run() + 416
+4   eglantine                     	       0x10586ce8c 0x104914000 + 16092812
+5   libsystem_pthread.dylib       	       0x1871d0ce4 _pthread_start + 136
+6   libsystem_pthread.dylib       	       0x1871cbcd0 thread_start + 8
+
+Thread 6:: org.libusb.device-hotplug
+0   libsystem_kernel.dylib        	       0x18718bc20 mach_msg2_trap + 8
+1   libsystem_kernel.dylib        	       0x18719e8e0 mach_msg2_internal + 76
+2   libsystem_kernel.dylib        	       0x187194a28 mach_msg_overwrite + 480
+3   libsystem_kernel.dylib        	       0x18718bfac mach_msg + 24
+4   CoreFoundation                	       0x18b395ac8 __CFRunLoopServiceMachPort + 160
+5   CoreFoundation                	       0x18b394310 __CFRunLoopRun + 1172
+6   CoreFoundation                	       0x18b46ec10 _CFRunLoopRunSpecificWithOptions + 536
+7   CoreFoundation                	       0x18b40c3b4 CFRunLoopRun + 64
+8   libusb-1.0.0.dylib            	       0x107a80950 0x107a74000 + 51536
+9   libsystem_pthread.dylib       	       0x1871d0ce4 _pthread_start + 136
+10  libsystem_pthread.dylib       	       0x1871cbcd0 thread_start + 8
+
+Thread 7:: ScanGCAdapter
+0   libsystem_kernel.dylib        	       0x18718f50c __psynch_cvwait + 8
+1   libsystem_pthread.dylib       	       0x1871d11b4 _pthread_cond_wait + 980
+2   libc++.1.dylib                	       0x18c1a9854 std::__1::condition_variable::__do_timed_wait(std::__1::unique_lock<std::__1::mutex>&, std::__1::chrono::time_point<std::__1::chrono::system_clock, std::__1::chrono::duration<long long, std::__1::ratio<1l, 1000000000l>>>) + 104
+3   eglantine                     	       0x104bda694 0x104914000 + 2909844
+4   eglantine                     	       0x1053180bc 0x104914000 + 10502332
+5   eglantine                     	       0x10531301c 0x104914000 + 10481692
+6   eglantine                     	       0x105334c54 InputCommon::GCAdapter::AdapterScanThread(std::__1::stop_token) + 228
+7   eglantine                     	       0x1053367fc 0x104914000 + 10627068
+8   libsystem_pthread.dylib       	       0x1871d0ce4 _pthread_start + 136
+9   libsystem_pthread.dylib       	       0x1871cbcd0 thread_start + 8
+
+Thread 8:: cemuhookWorker
+0   libsystem_kernel.dylib        	       0x187191fcc kevent + 8
+1   eglantine                     	       0x1052f1a6c 0x104914000 + 10345068
+2   eglantine                     	       0x1052ef938 0x104914000 + 10336568
+3   eglantine                     	       0x1052ef658 0x104914000 + 10335832
+4   eglantine                     	       0x1052e9854 0x104914000 + 10311764
+5   eglantine                     	       0x1052f4814 0x104914000 + 10356756
+6   libsystem_pthread.dylib       	       0x1871d0ce4 _pthread_start + 136
+7   libsystem_pthread.dylib       	       0x1871cbcd0 thread_start + 8
+
+Thread 9:
+
+Thread 10:: JoyconScanThread
+0   libsystem_kernel.dylib        	       0x18718f50c __psynch_cvwait + 8
+1   libsystem_pthread.dylib       	       0x1871d11b4 _pthread_cond_wait + 980
+2   libc++.1.dylib                	       0x18c1a9854 std::__1::condition_variable::__do_timed_wait(std::__1::unique_lock<std::__1::mutex>&, std::__1::chrono::time_point<std::__1::chrono::system_clock, std::__1::chrono::duration<long long, std::__1::ratio<1l, 1000000000l>>>) + 104
+3   eglantine                     	       0x104bda694 0x104914000 + 2909844
+4   eglantine                     	       0x1053180bc 0x104914000 + 10502332
+5   eglantine                     	       0x10531301c 0x104914000 + 10481692
+6   eglantine                     	       0x105311c98 InputCommon::Joycons::ScanThread(std::__1::stop_token) + 268
+7   eglantine                     	       0x105317ee8 0x104914000 + 10501864
+8   libsystem_pthread.dylib       	       0x1871d0ce4 _pthread_start + 136
+9   libsystem_pthread.dylib       	       0x1871cbcd0 thread_start + 8
+
+Thread 11:: Thread (pooled)
+0   libsystem_kernel.dylib        	       0x18718f50c __psynch_cvwait + 8
+1   libsystem_pthread.dylib       	       0x1871d11b4 _pthread_cond_wait + 980
+2   QtCore                        	       0x10b0f55c4 0x10af14000 + 1971652
+3   QtCore                        	       0x10b0f5284 0x10af14000 + 1970820
+4   QtCore                        	       0x10b0f51c0 QWaitCondition::wait(QMutex*, QDeadlineTimer) + 96
+5   QtCore                        	       0x10b064608 0x10af14000 + 1377800
+6   QtCore                        	       0x10b0ef780 0x10af14000 + 1947520
+7   libsystem_pthread.dylib       	       0x1871d0ce4 _pthread_start + 136
+8   libsystem_pthread.dylib       	       0x1871cbcd0 thread_start + 8
+
+Thread 12:: Thread (pooled)
+0   libsystem_kernel.dylib        	       0x18718f50c __psynch_cvwait + 8
+1   libsystem_pthread.dylib       	       0x1871d11b4 _pthread_cond_wait + 980
+2   QtCore                        	       0x10b0f55c4 0x10af14000 + 1971652
+3   QtCore                        	       0x10b0f5284 0x10af14000 + 1970820
+4   QtCore                        	       0x10b0f51c0 QWaitCondition::wait(QMutex*, QDeadlineTimer) + 96
+5   QtCore                        	       0x10b064608 0x10af14000 + 1377800
+6   QtCore                        	       0x10b0ef780 0x10af14000 + 1947520
+7   libsystem_pthread.dylib       	       0x1871d0ce4 _pthread_start + 136
+8   libsystem_pthread.dylib       	       0x1871cbcd0 thread_start + 8
+
+Thread 13:: Thread (pooled)
+0   libsystem_kernel.dylib        	       0x18718f50c __psynch_cvwait + 8
+1   libsystem_pthread.dylib       	       0x1871d11b4 _pthread_cond_wait + 980
+2   QtCore                        	       0x10b0f55c4 0x10af14000 + 1971652
+3   QtCore                        	       0x10b0f5284 0x10af14000 + 1970820
+4   QtCore                        	       0x10b0f51c0 QWaitCondition::wait(QMutex*, QDeadlineTimer) + 96
+5   QtCore                        	       0x10b064608 0x10af14000 + 1377800
+6   QtCore                        	       0x10b0ef780 0x10af14000 + 1947520
+7   libsystem_pthread.dylib       	       0x1871d0ce4 _pthread_start + 136
+8   libsystem_pthread.dylib       	       0x1871cbcd0 thread_start + 8
+
+Thread 14:: Thread (pooled)
+0   libsystem_kernel.dylib        	       0x18718f50c __psynch_cvwait + 8
+1   libsystem_pthread.dylib       	       0x1871d11b4 _pthread_cond_wait + 980
+2   QtCore                        	       0x10b0f55c4 0x10af14000 + 1971652
+3   QtCore                        	       0x10b0f5284 0x10af14000 + 1970820
+4   QtCore                        	       0x10b0f51c0 QWaitCondition::wait(QMutex*, QDeadlineTimer) + 96
+5   QtCore                        	       0x10b064608 0x10af14000 + 1377800
+6   QtCore                        	       0x10b0ef780 0x10af14000 + 1947520
+7   libsystem_pthread.dylib       	       0x1871d0ce4 _pthread_start + 136
+8   libsystem_pthread.dylib       	       0x1871cbcd0 thread_start + 8
+
+Thread 15:: Thread (pooled)
+0   libsystem_kernel.dylib        	       0x18718f50c __psynch_cvwait + 8
+1   libsystem_pthread.dylib       	       0x1871d11b4 _pthread_cond_wait + 980
+2   QtCore                        	       0x10b0f55c4 0x10af14000 + 1971652
+3   QtCore                        	       0x10b0f5284 0x10af14000 + 1970820
+4   QtCore                        	       0x10b0f51c0 QWaitCondition::wait(QMutex*, QDeadlineTimer) + 96
+5   QtCore                        	       0x10b064608 0x10af14000 + 1377800
+6   QtCore                        	       0x10b0ef780 0x10af14000 + 1947520
+7   libsystem_pthread.dylib       	       0x1871d0ce4 _pthread_start + 136
+8   libsystem_pthread.dylib       	       0x1871cbcd0 thread_start + 8
+
+Thread 16:: Thread (pooled)
+0   libsystem_kernel.dylib        	       0x18718f50c __psynch_cvwait + 8
+1   libsystem_pthread.dylib       	       0x1871d11b4 _pthread_cond_wait + 980
+2   QtCore                        	       0x10b0f55c4 0x10af14000 + 1971652
+3   QtCore                        	       0x10b0f5284 0x10af14000 + 1970820
+4   QtCore                        	       0x10b0f51c0 QWaitCondition::wait(QMutex*, QDeadlineTimer) + 96
+5   QtCore                        	       0x10b064608 0x10af14000 + 1377800
+6   QtCore                        	       0x10b0ef780 0x10af14000 + 1947520
+7   libsystem_pthread.dylib       	       0x1871d0ce4 _pthread_start + 136
+8   libsystem_pthread.dylib       	       0x1871cbcd0 thread_start + 8
+
+Thread 17:
+
+Thread 18:
+
+Thread 19:
+
+Thread 20:
+
+Thread 21:
+
+Thread 22:
+
+Thread 23:: HostTiming
+0   libsystem_kernel.dylib        	       0x18718f50c __psynch_cvwait + 8
+1   libsystem_pthread.dylib       	       0x1871d11b4 _pthread_cond_wait + 980
+2   libc++.1.dylib                	       0x18c1a97bc std::__1::condition_variable::wait(std::__1::unique_lock<std::__1::mutex>&) + 32
+3   eglantine                     	       0x104e6ee20 0x104914000 + 5615136
+4   libsystem_pthread.dylib       	       0x1871d0ce4 _pthread_start + 136
+5   libsystem_pthread.dylib       	       0x1871cbcd0 thread_start + 8
+
+Thread 24:
+0   libsystem_kernel.dylib        	       0x18718bc20 mach_msg2_trap + 8
+1   libsystem_kernel.dylib        	       0x18719e8e0 mach_msg2_internal + 76
+2   libsystem_kernel.dylib        	       0x187194a28 mach_msg_overwrite + 480
+3   libsystem_kernel.dylib        	       0x18718bfac mach_msg + 24
+4   eglantine                     	       0x105a568cc 0x104914000 + 18098380
+5   eglantine                     	       0x105a56a10 0x104914000 + 18098704
+6   libsystem_pthread.dylib       	       0x1871d0ce4 _pthread_start + 136
+7   libsystem_pthread.dylib       	       0x1871cbcd0 thread_start + 8
+
+
+Thread 0 crashed with ARM Thread State (64-bit):
+    x0: 0x0000007fe4744028   x1: 0x00000071e8404280   x2: 0x000000011f9a20c0   x3: 0x0000007967a0d410
+    x4: 0x0000000000000141   x5: 0x0000000000000155   x6: 0x000000000000000b   x7: 0x000000016b4e7ac0
+    x8: 0x00000071e8404000   x9: 0x00000000efffdebe  x10: 0x0000000000000000  x11: 0x0000000000000000
+   x12: 0x0015700010002141  x13: 0x0015600010001935  x14: 0x0000000000002000  x15: 0x0000000000000011
+   x16: 0x000000000000a9d9  x17: 0x0000100000000000  x18: 0x0000000000000000  x19: 0x0000007fe4744028
+   x20: 0x00000071e8404280  x21: 0x00000071e8404000  x22: 0x0000007964563288  x23: 0x0000000000002c78
+   x24: 0x00000071e97a1490  x25: 0x000000016b4e7c10  x26: 0x00000071e97a0ed8  x27: 0x000000016b4e7c68
+   x28: 0x0000000000000004   fp: 0x000000016b4e7ad0   lr: 0x0000000104faf5cc
+    sp: 0x000000016b4e7ac0   pc: 0x0000000104f8e418 cpsr: 0x00001000
+   far: 0x0000007fe4744030  esr: 0x92000006 (Data Abort) byte read Translation fault
+
+Binary Images:
+       0x104914000 -        0x1067a7fff com.yuzu-emu.yuzu (*) <b58fee5a-cad1-3e87-969a-51979ccc665a> /Applications/eglantine.app/Contents/MacOS/eglantine
+       0x107d48000 -        0x107e1ffff org.qt-project.QtCharts (6.12) <907a24a6-35df-36bc-b843-fad25312a780> /Applications/eglantine.app/Contents/Frameworks/QtCharts.framework/Versions/A/QtCharts
+       0x107a34000 -        0x107a37fff org.qt-project.QtConcurrent (6.12) <025148d6-7fb7-307d-ac95-5a93ddd8b5e0> /Applications/eglantine.app/Contents/Frameworks/QtConcurrent.framework/Versions/A/QtConcurrent
+       0x107a74000 -        0x107a8bfff libusb-1.0.0.dylib (*) <0fd95c30-6469-3c52-83ca-1059f9591751> /Applications/eglantine.app/Contents/Frameworks/libusb-1.0.0.dylib
+       0x108854000 -        0x109153fff libavcodec.63.dylib (*) <46955f54-53b6-39b8-932b-0a841dfa7490> /Applications/eglantine.app/Contents/Frameworks/libavcodec.63.dylib
+       0x107aa0000 -        0x107ab3fff libavdevice.63.dylib (*) <1c09f0d1-c303-3ede-a975-1bd21428312f> /Applications/eglantine.app/Contents/Frameworks/libavdevice.63.dylib
+       0x1081a8000 -        0x1083effff libavfilter.12.dylib (*) <3cd87214-6bf9-3bcd-92ac-84d9849d7fe6> /Applications/eglantine.app/Contents/Frameworks/libavfilter.12.dylib
+       0x10848c000 -        0x108693fff libavformat.63.dylib (*) <b340ac75-f20c-308f-aecb-a2c759153a28> /Applications/eglantine.app/Contents/Frameworks/libavformat.63.dylib
+       0x107ec8000 -        0x107f53fff libavutil.61.dylib (*) <12e1acd6-0f45-3a44-8ed5-4f4b5ef28a8c> /Applications/eglantine.app/Contents/Frameworks/libavutil.61.dylib
+       0x107ac8000 -        0x107adbfff libswresample.7.dylib (*) <853e6268-0a0f-3d61-a215-ba8105abaf9f> /Applications/eglantine.app/Contents/Frameworks/libswresample.7.dylib
+       0x107ba4000 -        0x107c3ffff libswscale.10.dylib (*) <b4d5dd97-cc74-3357-aad6-624ade0af4c9> /Applications/eglantine.app/Contents/Frameworks/libswscale.10.dylib
+       0x107aec000 -        0x107b03fff libboost_filesystem.dylib (*) <c6669a11-2171-3bc8-ac5e-d71ef8b614d0> /Applications/eglantine.app/Contents/Frameworks/libboost_filesystem.dylib
+       0x107b18000 -        0x107b1bfff libboost_atomic.dylib (*) <61e45a0e-6fab-311f-b405-4de929173d5e> /Applications/eglantine.app/Contents/Frameworks/libboost_atomic.dylib
+       0x107a48000 -        0x107a4bfff libboost_context.dylib (*) <5b601d68-8028-3cea-a5a8-ca0e2e30cbde> /Applications/eglantine.app/Contents/Frameworks/libboost_context.dylib
+       0x107b58000 -        0x107b6bfff libfmt.12.dylib (*) <27904731-92d9-3fa4-8735-ee244f3023fd> /Applications/eglantine.app/Contents/Frameworks/libfmt.12.dylib
+       0x10808c000 -        0x1080abfff liblz4.1.dylib (*) <4251071a-f8d8-3969-910b-705cd954ffb9> /Applications/eglantine.app/Contents/Frameworks/liblz4.1.dylib
+       0x1099e8000 -        0x109bb3fff libSDL3.0.dylib (*) <dd8f0a30-68ec-3713-9c31-4d868143916e> /Applications/eglantine.app/Contents/Frameworks/libSDL3.0.dylib
+       0x107b7c000 -        0x107b8bfff libz.1.dylib (*) <dc0ac550-a46e-31db-af8c-dd801f65500e> /Applications/eglantine.app/Contents/Frameworks/libz.1.dylib
+       0x1086ec000 -        0x10877ffff libssl.3.dylib (*) <6af519c1-ed73-3bbd-bef4-43f6bd549a88> /Applications/eglantine.app/Contents/Frameworks/libssl.3.dylib
+       0x10a034000 -        0x10a357fff libcrypto.3.dylib (*) <11ab0b0b-d58d-3c6c-8fde-52fd3fb724db> /Applications/eglantine.app/Contents/Frameworks/libcrypto.3.dylib
+       0x1080b8000 -        0x1080d7fff libbrotlicommon.1.dylib (*) <590f161a-25b0-328f-9688-d054320fa38b> /Applications/eglantine.app/Contents/Frameworks/libbrotlicommon.1.dylib
+       0x1097d8000 -        0x109867fff libbrotlienc.1.dylib (*) <e437bb00-82ce-3bb9-ab31-e9de08a3d764> /Applications/eglantine.app/Contents/Frameworks/libbrotlienc.1.dylib
+       0x107b34000 -        0x107b3ffff libbrotlidec.1.dylib (*) <e564c703-d2f2-3382-b8cf-d810955185e8> /Applications/eglantine.app/Contents/Frameworks/libbrotlidec.1.dylib
+       0x1080e4000 -        0x1080ebfff org.qt-project.QtOpenGLWidgets (6.12) <411b549d-d9b7-386e-aa1e-5be88ec26f7e> /Applications/eglantine.app/Contents/Frameworks/QtOpenGLWidgets.framework/Versions/A/QtOpenGLWidgets
+       0x10a9c0000 -        0x10adb7fff org.qt-project.QtWidgets (6.12) <54ec406f-7c67-3587-b009-b097d9d64011> /Applications/eglantine.app/Contents/Frameworks/QtWidgets.framework/Versions/A/QtWidgets
+       0x1087c4000 -        0x10881ffff org.qt-project.QtOpenGL (6.12) <934baaa1-1d17-3007-a404-87d51b2501d1> /Applications/eglantine.app/Contents/Frameworks/QtOpenGL.framework/Versions/A/QtOpenGL
+       0x10b4dc000 -        0x10b95bfff org.qt-project.QtGui (6.12) <578b5cab-0239-3cf7-a07f-f80a5267578e> /Applications/eglantine.app/Contents/Frameworks/QtGui.framework/Versions/A/QtGui
+       0x10af14000 -        0x10b31ffff org.qt-project.QtCore (6.12) <f630743c-f928-3c70-ad73-072e706d4956> /Applications/eglantine.app/Contents/Frameworks/QtCore.framework/Versions/A/QtCore
+       0x109bfc000 -        0x109cf7fff libglib-2.0.0.dylib (*) <2ff54d2a-bf4d-3707-a54a-aed78ee91245> /Applications/eglantine.app/Contents/Frameworks/libglib-2.0.0.dylib
+       0x109878000 -        0x1098effff org.qt-project.QtDBus (6.12) <6a94c7aa-7d86-332a-9005-2d70a15c2b25> /Applications/eglantine.app/Contents/Frameworks/QtDBus.framework/Versions/A/QtDBus
+       0x108100000 -        0x108123fff libpng16.16.dylib (*) <7477c063-3048-3006-b32f-6a0c0451fce2> /Applications/eglantine.app/Contents/Frameworks/libpng16.16.dylib
+       0x109e28000 -        0x109f0bfff libharfbuzz.0.dylib (*) <000edc03-8338-3b00-b6e4-01c7df322427> /Applications/eglantine.app/Contents/Frameworks/libharfbuzz.0.dylib
+       0x108134000 -        0x108143fff libmd4c.0.dylib (*) <dcc7da10-6b70-39a5-bc61-c8c1ec420348> /Applications/eglantine.app/Contents/Frameworks/libmd4c.0.dylib
+       0x109d28000 -        0x109dabfff libfreetype.6.dylib (*) <7c5bd7e6-b521-3ff8-add2-a2cf338b0253> /Applications/eglantine.app/Contents/Frameworks/libfreetype.6.dylib
+       0x107a5c000 -        0x107a5ffff libgthread-2.0.0.dylib (*) <dec74d42-62e2-3643-a2d7-bcaa8ade3ef4> /Applications/eglantine.app/Contents/Frameworks/libgthread-2.0.0.dylib
+       0x109918000 -        0x10993ffff libintl.8.dylib (*) <d989156f-e9d3-3b0b-a4cc-d5a2ec16a5fb> /Applications/eglantine.app/Contents/Frameworks/libintl.8.dylib
+       0x109f28000 -        0x109f9ffff libpcre2-8.0.dylib (*) <62682f15-fa68-3f00-94fe-37639b916371> /Applications/eglantine.app/Contents/Frameworks/libpcre2-8.0.dylib
+       0x109950000 -        0x10997ffff libdbus-1.3.dylib (*) <8a6a6e88-818b-34f9-b621-7d5091bf4d5e> /Applications/eglantine.app/Contents/Frameworks/libdbus-1.3.dylib
+       0x10a708000 -        0x10a8bffff libicui18n.79.dylib (*) <8841fa3f-ed94-327c-ac9a-277f84c78607> /Applications/eglantine.app/Contents/Frameworks/libicui18n.79.dylib
+       0x10baac000 -        0x10bbeffff libicuuc.79.dylib (*) <1cc3dd2c-5159-396d-b75a-337658c5ff30> /Applications/eglantine.app/Contents/Frameworks/libicuuc.79.dylib
+       0x10dc6c000 -        0x10fc6ffff libicudata.79.dylib (*) <73db9de8-16c9-332b-85e2-a36dd9fa5e19> /Applications/eglantine.app/Contents/Frameworks/libicudata.79.dylib
+       0x107cb8000 -        0x107cc3fff libdouble-conversion.3.dylib (*) <a37dddd2-a19d-363b-b32a-90da247139e4> /Applications/eglantine.app/Contents/Frameworks/libdouble-conversion.3.dylib
+       0x108150000 -        0x108157fff libb2.1.dylib (*) <cdb9743e-4399-33d0-a9af-8667f7f00478> /Applications/eglantine.app/Contents/Frameworks/libb2.1.dylib
+       0x10a470000 -        0x10a4dffff libpcre2-16.0.dylib (*) <0572dec6-cc2f-3a22-a3e2-7e3cb3837a74> /Applications/eglantine.app/Contents/Frameworks/libpcre2-16.0.dylib
+       0x10a5e0000 -        0x10a687fff libssl.4.dylib (*) <d0f196b4-3152-3a42-9ac3-f9a5c9b53cb8> /Applications/eglantine.app/Contents/Frameworks/libssl.4.dylib
+       0x10c0b8000 -        0x10c413fff libcrypto.4.dylib (*) <3275175d-e64b-3fb6-a42f-70a5b28f98c4> /Applications/eglantine.app/Contents/Frameworks/libcrypto.4.dylib
+       0x10b400000 -        0x10b4b3fff libzstd.1.dylib (*) <4a8d308c-5bfd-3d25-9bbf-5bd0a4adb139> /Applications/eglantine.app/Contents/Frameworks/libzstd.1.dylib
+       0x108188000 -        0x10819bfff libgraphite2.3.dylib (*) <6a793c2f-5759-3012-8ccc-7dc558236eaf> /Applications/eglantine.app/Contents/Frameworks/libgraphite2.3.dylib
+       0x10bdd8000 -        0x10bf4ffff libvpx.12.dylib (*) <d8f11def-0fbf-375d-8f65-b402e2599da1> /Applications/eglantine.app/Contents/Frameworks/libvpx.12.dylib
+       0x109dc0000 -        0x109ddffff liblzma.5.dylib (*) <1b6f406d-da60-3509-8f69-51f73b16e1f8> /Applications/eglantine.app/Contents/Frameworks/liblzma.5.dylib
+       0x10bc50000 -        0x10bcf7fff libdav1d.7.dylib (*) <6cb4f442-8d2d-350c-a45e-5d219c3f62fe> /Applications/eglantine.app/Contents/Frameworks/libdav1d.7.dylib
+       0x109fb0000 -        0x109fd7fff libmp3lame.0.dylib (*) <6d9587ec-205a-3573-8a72-cec524e533a2> /Applications/eglantine.app/Contents/Frameworks/libmp3lame.0.dylib
+       0x10a548000 -        0x10a593fff libopus.0.dylib (*) <1c7445f6-fb0e-33ea-8aa8-18597a9443ac> /Applications/eglantine.app/Contents/Frameworks/libopus.0.dylib
+       0x10c7d0000 -        0x10ca6bfff libSvtAv1Enc.4.dylib (*) <7404ff92-07ed-3b15-b1b2-14ca8847c26e> /Applications/eglantine.app/Contents/Frameworks/libSvtAv1Enc.4.dylib
+       0x10c520000 -        0x10c63ffff libx264.165.dylib (*) <b916484f-5239-335b-b9fe-4e71261da16b> /Applications/eglantine.app/Contents/Frameworks/libx264.165.dylib
+       0x10d1f0000 -        0x10d7e7fff libx265.217.dylib (*) <b46dd5f2-dc75-3298-a694-cd4dab7fd179> /Applications/eglantine.app/Contents/Frameworks/libx265.217.dylib
+       0x10a4f0000 -        0x10a527fff libmpg123.0.dylib (*) <10048eba-6dd5-3148-92e9-04c36add1e41> /Applications/eglantine.app/Contents/Frameworks/libmpg123.0.dylib
+       0x10caf4000 -        0x10cb27fff libvmaf.3.dylib (*) <a29f9509-5876-379a-af9f-43bf2525d3be> /Applications/eglantine.app/Contents/Frameworks/libvmaf.3.dylib
+       0x10d9ec000 -        0x10da93fff libqcocoa.dylib (*) <9940aa27-2681-31a0-bf9d-778156d84c38> /Applications/eglantine.app/Contents/PlugIns/platforms/libqcocoa.dylib
+       0x10a6f4000 -        0x10a6fffff libobjc-trampolines.dylib (*) <c7d2186b-cec3-36af-b45b-666f3843b773> /usr/lib/libobjc-trampolines.dylib
+       0x10c790000 -        0x10c7b3fff libqmacstyle.dylib (*) <e1d3b57c-0a69-3e77-bce9-399794b11660> /Applications/eglantine.app/Contents/PlugIns/styles/libqmacstyle.dylib
+       0x10c768000 -        0x10c76ffff libqico.dylib (*) <fa696619-5a60-3081-b060-6b19392fc4c1> /Applications/eglantine.app/Contents/PlugIns/imageformats/libqico.dylib
+       0x10d1bc000 -        0x10d1c7fff com.apple.iokit.IOHIDLib (2.0.0) <fdf55c73-7dc6-3778-a777-c2bd9e9189f3> /System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib
+       0x10d980000 -        0x10d987fff libqgif.dylib (*) <50acab2d-8938-35ba-a023-559c60593067> /Applications/eglantine.app/Contents/PlugIns/imageformats/libqgif.dylib
+       0x10d998000 -        0x10d99ffff libqwbmp.dylib (*) <5f8f6b55-d84f-3f3e-8a15-0be43c16472b> /Applications/eglantine.app/Contents/PlugIns/imageformats/libqwbmp.dylib
+       0x11ec50000 -        0x11ec57fff libqwebp.dylib (*) <920bdd34-47ca-331a-8ef2-b346934ab2e2> /Applications/eglantine.app/Contents/PlugIns/imageformats/libqwebp.dylib
+       0x10d9b0000 -        0x10d9b3fff libwebpdemux.2.dylib (*) <bf9af5c4-00bb-3529-9ae5-664a9fb2d0d9> /Applications/eglantine.app/Contents/Frameworks/libwebpdemux.2.dylib
+       0x11ec68000 -        0x11ec6ffff libwebpmux.3.dylib (*) <1265aae0-48f0-397e-b700-a6b412288eb5> /Applications/eglantine.app/Contents/Frameworks/libwebpmux.3.dylib
+       0x11eccc000 -        0x11ed0bfff libwebp.7.dylib (*) <43d2cc31-59bf-35ba-aad9-3516dbb13540> /Applications/eglantine.app/Contents/Frameworks/libwebp.7.dylib
+       0x11ec7c000 -        0x11ec7ffff libsharpyuv.0.dylib (*) <47376e2c-c544-37ef-bd5d-040a84a1d83f> /Applications/eglantine.app/Contents/Frameworks/libsharpyuv.0.dylib
+       0x11ec90000 -        0x11ec97fff libqmacheif.dylib (*) <562bd91a-a0e4-3bfd-8299-8551b84f4b4b> /Applications/eglantine.app/Contents/PlugIns/imageformats/libqmacheif.dylib
+       0x11ed1c000 -        0x11ed27fff libqjpeg.dylib (*) <899d6a79-dc85-3137-86af-b05f19bce97f> /Applications/eglantine.app/Contents/PlugIns/imageformats/libqjpeg.dylib
+       0x11edac000 -        0x11ee0bfff libjpeg.8.dylib (*) <def4f136-56ef-370d-9e0b-d9b151464a3b> /Applications/eglantine.app/Contents/Frameworks/libjpeg.8.dylib
+       0x11ed3c000 -        0x11ed47fff libqtiff.dylib (*) <f666ef63-4d19-35c7-b72d-1f6c19c462e0> /Applications/eglantine.app/Contents/PlugIns/imageformats/libqtiff.dylib
+       0x11ee98000 -        0x11eefffff libtiff.6.dylib (*) <bad662af-1dab-3278-84d5-96dd88e3369a> /Applications/eglantine.app/Contents/Frameworks/libtiff.6.dylib
+       0x11eca8000 -        0x11ecaffff libqicns.dylib (*) <cb38538a-03ee-3bc7-a734-68ae7963c686> /Applications/eglantine.app/Contents/PlugIns/imageformats/libqicns.dylib
+       0x11ed58000 -        0x11ed5ffff libqtga.dylib (*) <947b7873-2f52-3e40-a05b-baa845968657> /Applications/eglantine.app/Contents/PlugIns/imageformats/libqtga.dylib
+       0x11ed70000 -        0x11ed77fff libqmacjp2.dylib (*) <61748257-3983-3dbb-87e8-8b71e2cab1b2> /Applications/eglantine.app/Contents/PlugIns/imageformats/libqmacjp2.dylib
+       0x11fd14000 -        0x120063fff libMoltenVK.dylib (*) <c658b154-34ec-3ecd-840b-3b9bd4e8083f> /Applications/eglantine.app/Contents/Frameworks/libMoltenVK.dylib
+       0x18b314000 -        0x18b7a732f com.apple.CoreFoundation (6.9) <0e72be04-5c19-3f5d-9809-94553e6a31f0> /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+       0x195a91000 -        0x195d79997 com.apple.HIToolbox (2.1.1) <104d7526-4f30-390b-9c29-e1edd3e77aa5> /System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/HIToolbox
+       0x191006000 -        0x1926ca6ef com.apple.AppKit (6.9) <84d3429a-075d-366d-95d1-36b2d44e8b5d> /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+       0x1870cb000 -        0x18718ac83 dyld (*) <d8104ed6-185e-3a2f-ad71-b91eddbe2598> /usr/lib/dyld
+               0x0 - 0xffffffffffffffff ??? (*) <00000000-0000-0000-0000-000000000000> ???
+       0x18718b000 -        0x1871c9a5b libsystem_kernel.dylib (*) <f2bceb9a-0fec-3c92-b6ea-8e37157050a8> /usr/lib/system/libsystem_kernel.dylib
+       0x1871ca000 -        0x1871d68ab libsystem_pthread.dylib (*) <d5e656b3-84b5-368d-a6e7-ccc1a736fb75> /usr/lib/system/libsystem_pthread.dylib
+       0x18c1a3000 -        0x18c238033 libc++.1.dylib (*) <29ff7149-ab23-3dec-8da3-39e2cb145f89> /usr/lib/libc++.1.dylib
+
+External Modification Summary:
+  Calls made by other processes targeting this process:
+    task_for_pid: 0
+    thread_create: 0
+    thread_set_state: 0
+  Calls made by this process:
+    task_for_pid: 0
+    thread_create: 0
+    thread_set_state: 0
+  Calls made by all processes on this machine:
+    task_for_pid: 0
+    thread_create: 0
+    thread_set_state: 0
+
+VM Region Summary:
+ReadOnly portion of Libraries: Total=3.1G resident=0K(0%) swapped_out_or_unallocated=3.1G(100%)
+Writable regions: Total=1.2G written=1426K(0%) resident=1426K(0%) swapped_out=0K(0%) unallocated=1.2G(100%)
+
+                                VIRTUAL   REGION 
+REGION TYPE                        SIZE    COUNT (non-coalesced) 
+===========                     =======  ======= 
+Accelerate Framework               128K        1 
+Activity Tracing                   256K        1 
+ColorSync                           16K        1 
+CoreAnimation                      880K       52 
+CoreGraphics                        80K        5 
+CoreUI Image Data                 1312K       10 
+Dyld Private Memory                672K        6 
+Foundation                          16K        1 
+Guard                            385.0G        1 
+Malloc                           421.5M       84 
+Malloc Guard Page                 3840K        4 
+OS Alloc Once                       32K        1 
+Stack                             20.7M       25 
+Stack Guard                       56.4M       25 
+Untagged                         768.5M       20 
+Untagged (reserved)                1.0G        2         reserved VM address space (unallocated)
+__AUTH                            5690K      540 
+__AUTH_CONST                     100.5M     1063 
+__CTF                               824        1 
+__DATA                            59.2M     1101 
+__DATA_CONST                      42.6M     1144 
+__DATA_DIRTY                      16.5M     1007 
+__FONT_DATA                        2352        1 
+__LINKEDIT                         1.6G       80 
+__OBJC_RO                        118.5M        1 
+__OBJC_RW                         2740K        1 
+__TEXT                             1.5G     1234 
+__TPRO_CONST                       132K        4 
+mapped file                      298.9M       33 
+page table in kernel              1426K        1 
+shared memory                     1440K       19 
+===========                     =======  ======= 
+TOTAL                            391.0G     6469 
+TOTAL, minus reserved VM space   390.0G     6469 
+
+
+-----------
+Full Report
+-----------
+
+{"app_name":"eglantine","timestamp":"2026-12-11 17:50:31.00 +0100","app_version":"","slice_uuid":"b58fee5a-cad1-3e87-969a-51979ccc665a","build_version":"","platform":1,"bundleID":"com.yuzu-emu.yuzu","share_with_app_devs":0,"is_first_party":0,"bug_type":"309","os_version":"macOS 27.2.1 (26B131)","roots_installed":0,"name":"eglantine","incident_id":"86B9D14A-418B-46A3-B946-6976B694FC9C"}
+{
+  "uptime" : 290000,
+  "procRole" : "Foreground",
+  "version" : 2,
+  "userID" : 501,
+  "deployVersion" : 210,
+  "modelCode" : "MacBookPro18,3",
+  "coalitionID" : 30666,
+  "osVersion" : {
+    "train" : "macOS 27.2.1",
+    "build" : "26B131",
+    "releaseType" : "User"
+  },
+  "captureTime" : "2026-12-11 17:50:28.6995 +0100",
+  "codeSigningMonitor" : 2,
+  "incident" : "86B9D14A-418B-46A3-B946-6976B694FC9C",
+  "pid" : 48411,
+  "translated" : false,
+  "cpuType" : "ARM-64",
+  "procLaunch" : "2026-12-11 17:50:00.2314 +0100",
+  "procStartAbsTime" : 7024913060744,
+  "procExitAbsTime" : 7025594310687,
+  "procName" : "eglantine",
+  "procPath" : "\/Applications\/eglantine.app\/Contents\/MacOS\/eglantine",
+  "bundleInfo" : {"CFBundleShortVersionString":"","CFBundleVersion":"","CFBundleIdentifier":"com.yuzu-emu.yuzu"},
+  "storeInfo" : {"deviceIdentifierForVendor":"CA25C8B4-2E8E-5DD6-90B6-ACF5907DF4CC","thirdParty":true},
+  "parentProc" : "launchd",
+  "parentPid" : 1,
+  "coalitionName" : "com.yuzu-emu.yuzu",
+  "crashReporterKey" : "D959150A-0BDF-60D5-0FA0-BE1E341EEBF0",
+  "developerMode" : 1,
+  "codeSigningID" : "com.yuzu-emu.yuzu",
+  "codeSigningTeamID" : "",
+  "codeSigningFlags" : 570425857,
+  "codeSigningValidationCategory" : 10,
+  "codeSigningTrustLevel" : 4294967295,
+  "codeSigningAuxiliaryInfo" : 0,
+  "instructionByteStream" : {"beforePC":"hgWAUmpA+Jdv6PeX\/XtCqf\/DAJHAA1\/W9E++qf17Aan9QwCR8wMAqg==","atPC":"AARA+YDlAJT0AwCqaAJA+QkBQLIfAQDxigKJmukDCKpqfunIPwEI6w=="},
+  "bootSessionUUID" : "FD493096-7E1F-4F97-8302-2C9403EE7FB5",
+  "wakeTime" : 674,
+  "sleepWakeUUID" : "C0DC35C7-3A00-4627-9CA5-3E52AC864928",
+  "sip" : "enabled",
+  "vmRegionInfo" : "0x7fe4744030 is not in any region.  \n      REGION TYPE                    START - END         [ VSIZE] PRT\/MAX SHRMOD  REGION DETAIL\n      UNUSED SPACE AT START\n--->  \n      UNUSED SPACE AT END",
+  "exception" : {"codes":"0x0000000000000001, 0x0000007fe4744030","rawCodes":[1,549293670448],"type":"EXC_BAD_ACCESS","signal":"SIGSEGV","subtype":"KERN_INVALID_ADDRESS at 0x0000007fe4744030"},
+  "termination" : {"flags":0,"code":11,"namespace":"SIGNAL","indicator":"Segmentation fault: 11","byProc":"exc handler","byPid":48411},
+  "vmregioninfo" : "0x7fe4744030 is not in any region.  \n      REGION TYPE                    START - END         [ VSIZE] PRT\/MAX SHRMOD  REGION DETAIL\n      UNUSED SPACE AT START\n--->  \n      UNUSED SPACE AT END",
+  "extMods" : {"caller":{"thread_create":0,"thread_set_state":0,"task_for_pid":0},"system":{"thread_create":0,"thread_set_state":0,"task_for_pid":0},"targeted":{"thread_create":0,"thread_set_state":0,"task_for_pid":0},"warnings":0},
+  "faultingThread" : 0,
+  "threads" : [{"triggered":true,"id":2570502,"threadState":{"x":[{"value":549293670440},{"value":489227829888},{"value":4825161920},{"value":521429636112},{"value":321},{"value":341},{"value":11},{"value":6095272640},{"value":489227829248},{"value":4026523326},{"value":0},{"value":0},{"value":6034120081678657},{"value":6016527895632181},{"value":8192},{"value":17},{"value":43481},{"value":17592186044416},{"value":0},{"value":549293670440},{"value":489227829888},{"value":489227829248},{"value":521374413448},{"value":11384},{"value":489248396432},{"value":6095272976},{"value":489248394968},{"value":6095273064},{"value":4}],"flavor":"ARM_THREAD_STATE64","lr":{"value":4378523084},"cpsr":{"value":4096},"fp":{"value":6095272656},"sp":{"value":6095272640},"esr":{"value":2449473542,"description":"(Data Abort) byte read Translation fault"},"pc":{"value":4378387480,"matchesCrashFrame":1},"far":{"value":549293670448}},"queue":"com.apple.main-thread","frames":[{"imageOffset":6792216,"symbol":"Kernel::KLightLock::Lock()","symbolLocation":16,"imageIndex":0},{"imageOffset":6927820,"symbol":"Kernel::KProcess::Terminate(Kernel::KernelCore&)","symbolLocation":44,"imageIndex":0},{"imageOffset":9389308,"symbol":"Service::Process::Finalize()","symbolLocation":60,"imageIndex":0},{"imageOffset":5589384,"imageIndex":0},{"imageOffset":5588508,"symbol":"Core::System::Load(Core::Frontend::EmuWindow&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, Service::AM::FrontendAppletParameters&)","symbolLocation":192,"imageIndex":0},{"imageOffset":2278840,"symbol":"MainWindow::LoadROM(QString const&, Service::AM::FrontendAppletParameters)","symbolLocation":916,"imageIndex":0},{"imageOffset":2185436,"symbol":"MainWindow::BootGame(QString const&, Service::AM::FrontendAppletParameters, StartGameType, bool)","symbolLocation":2796,"imageIndex":0},{"imageOffset":2225756,"symbol":"MainWindow::OnGameListLoadFile(QString, unsigned long long)","symbolLocation":52,"imageIndex":0},{"imageOffset":2516736,"imageIndex":0},{"imageOffset":2516568,"imageIndex":0},{"imageOffset":837772,"imageIndex":27},{"imageOffset":92932,"symbol":"GameList::GameChosen(QString const&, unsigned long long)","symbolLocation":60,"imageIndex":0},{"imageOffset":1391804,"symbol":"GameList::ValidateEntry(QModelIndex const&)","symbolLocation":844,"imageIndex":0},{"imageOffset":1422880,"imageIndex":0},{"imageOffset":837772,"imageIndex":27},{"imageOffset":837772,"imageIndex":27},{"imageOffset":934896,"imageIndex":24},{"imageOffset":934504,"imageIndex":24},{"imageOffset":938016,"symbol":"QAbstractButton::mouseReleaseEvent(QMouseEvent*)","symbolLocation":228,"imageIndex":24},{"imageOffset":321700,"symbol":"QWidget::event(QEvent*)","symbolLocation":2852,"imageIndex":24},{"imageOffset":48524,"symbol":"QApplicationPrivate::notify_helper(QObject*, QEvent*)","symbolLocation":252,"imageIndex":24},{"imageOffset":56676,"symbol":"QApplication::notify(QObject*, QEvent*)","symbolLocation":4624,"imageIndex":24},{"imageOffset":568644,"symbol":"QCoreApplication::notifyInternal2(QObject*, QEvent*)","symbolLocation":208,"imageIndex":27},{"imageOffset":50116,"symbol":"QApplicationPrivate::sendMouseEvent(QWidget*, QMouseEvent*, QWidget*, QWidget*, QWidget**, QPointer<QWidget>&, bool, bool)","symbolLocation":960,"imageIndex":24},{"imageOffset":401240,"imageIndex":24},{"imageOffset":397924,"imageIndex":24},{"imageOffset":48524,"symbol":"QApplicationPrivate::notify_helper(QObject*, QEvent*)","symbolLocation":252,"imageIndex":24},{"imageOffset":52556,"symbol":"QApplication::notify(QObject*, QEvent*)","symbolLocation":504,"imageIndex":24},{"imageOffset":568644,"symbol":"QCoreApplication::notifyInternal2(QObject*, QEvent*)","symbolLocation":208,"imageIndex":27},{"imageOffset":490532,"symbol":"QGuiApplicationPrivate::processMouseEvent(QWindowSystemInterfacePrivate::MouseEvent*)","symbolLocation":1664,"imageIndex":26},{"imageOffset":840668,"symbol":"QWindowSystemInterface::sendWindowSystemEvents(QFlags<QEventLoop::ProcessEventsFlag>)","symbolLocation":132,"imageIndex":26},{"imageOffset":93044,"imageIndex":58},{"imageOffset":530720,"symbol":"__CFRUNLOOP_IS_CALLING_OUT_TO_A_SOURCE0_PERFORM_FUNCTION__","symbolLocation":28,"imageIndex":79},{"imageOffset":530612,"symbol":"__CFRunLoopDoSource0","symbolLocation":224,"imageIndex":79},{"imageOffset":530000,"symbol":"__CFRunLoopDoSources0","symbolLocation":332,"imageIndex":79},{"imageOffset":524732,"symbol":"__CFRunLoopRun","symbolLocation":832,"imageIndex":79},{"imageOffset":1420304,"symbol":"_CFRunLoopRunSpecificWithOptions","symbolLocation":536,"imageIndex":79},{"imageOffset":767456,"symbol":"RunCurrentEventLoopInMode","symbolLocation":320,"imageIndex":80},{"imageOffset":780652,"symbol":"ReceiveNextEventCommon","symbolLocation":492,"imageIndex":80},{"imageOffset":2379192,"symbol":"_BlockUntilNextEventMatchingListInMode","symbolLocation":48,"imageIndex":80},{"imageOffset":3647680,"symbol":"_DPSBlockUntilNextEventMatchingListInMode","symbolLocation":292,"imageIndex":81},{"imageOffset":234908,"symbol":"_DPSNextEvent","symbolLocation":576,"imageIndex":81},{"imageOffset":8193528,"symbol":"-[NSApplication(NSEventRouting) _nextEventMatchingEventMask:untilDate:inMode:dequeue:]","symbolLocation":832,"imageIndex":81},{"imageOffset":8192232,"symbol":"-[NSApplication(NSEventRouting) nextEventMatchingMask:untilDate:inMode:dequeue:]","symbolLocation":344,"imageIndex":81},{"imageOffset":182560,"symbol":"-[NSApplication run]","symbolLocation":396,"imageIndex":81},{"imageOffset":85108,"imageIndex":58},{"imageOffset":599344,"symbol":"QEventLoop::exec(QFlags<QEventLoop::ProcessEventsFlag>)","symbolLocation":484,"imageIndex":27},{"imageOffset":570204,"symbol":"QCoreApplication::exec()","symbolLocation":220,"imageIndex":27},{"imageOffset":1573768,"symbol":"main","symbolLocation":1872,"imageIndex":0},{"imageOffset":204156,"symbol":"start","symbolLocation":6652,"imageIndex":82}]},{"id":2570666,"frames":[],"threadState":{"x":[{"value":6096416768},{"value":5635},{"value":6095880192},{"value":0},{"value":409604},{"value":18446744073709551615},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":0},"cpsr":{"value":4096},"fp":{"value":0},"sp":{"value":6096416768},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6561774780},"far":{"value":0}}},{"id":2570684,"frames":[],"threadState":{"x":[{"value":6098137088},{"value":29703},{"value":6097600512},{"value":0},{"value":409604},{"value":18446744073709551615},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":0},"cpsr":{"value":4096},"fp":{"value":0},"sp":{"value":6098137088},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6561774780},"far":{"value":0}}},{"id":2570685,"name":"com.apple.NSEventThread","threadState":{"x":[{"value":268451845},{"value":21592279046},{"value":8589934592,"objc-selector":"serInteractionDetected\""},{"value":123158187212800},{"value":0},{"value":123158187212800},{"value":2},{"value":4294967295},{"value":0},{"value":17179869184},{"value":0},{"value":2},{"value":0},{"value":0},{"value":28675},{"value":0},{"value":18446744073709551569},{"value":8201222712},{"value":0},{"value":4294967295},{"value":2},{"value":123158187212800},{"value":0},{"value":123158187212800},{"value":21592279046},{"value":6098706584},{"value":8589934592,"objc-selector":"serInteractionDetected\""},{"value":18446744073709550527},{"value":4412409862,"symbolLocation":76998,"symbol":"Tegra::g_nx2_async_reports_issued"}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6561589472},"cpsr":{"value":4096},"fp":{"value":6098706432},"sp":{"value":6098706352},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6561512480},"far":{"value":0}},"frames":[{"imageOffset":3104,"symbol":"mach_msg2_trap","symbolLocation":8,"imageIndex":84},{"imageOffset":80096,"symbol":"mach_msg2_internal","symbolLocation":76,"imageIndex":84},{"imageOffset":39464,"symbol":"mach_msg_overwrite","symbolLocation":480,"imageIndex":84},{"imageOffset":4012,"symbol":"mach_msg","symbolLocation":24,"imageIndex":84},{"imageOffset":531144,"symbol":"__CFRunLoopServiceMachPort","symbolLocation":160,"imageIndex":79},{"imageOffset":525072,"symbol":"__CFRunLoopRun","symbolLocation":1172,"imageIndex":79},{"imageOffset":1420304,"symbol":"_CFRunLoopRunSpecificWithOptions","symbolLocation":536,"imageIndex":79},{"imageOffset":1430868,"symbol":"_NSEventThread","symbolLocation":152,"imageIndex":81},{"imageOffset":27876,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":85},{"imageOffset":7376,"symbol":"thread_start","symbolLocation":8,"imageIndex":85}]},{"id":2570688,"name":"KWorkerTaskManager","threadState":{"x":[{"value":260},{"value":0},{"value":0},{"value":0},{"value":0},{"value":160},{"value":0},{"value":0},{"value":6099283432},{"value":0},{"value":0},{"value":2},{"value":2},{"value":0},{"value":0},{"value":0},{"value":305},{"value":8201220920},{"value":0},{"value":521385306744},{"value":521378000288},{"value":6099284192},{"value":0},{"value":0},{"value":0},{"value":256},{"value":1},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6561796532},"cpsr":{"value":1610616832},"fp":{"value":6099283552},"sp":{"value":6099283408},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6561527052},"far":{"value":0}},"frames":[{"imageOffset":17676,"symbol":"__psynch_cvwait","symbolLocation":8,"imageIndex":84},{"imageOffset":29108,"symbol":"_pthread_cond_wait","symbolLocation":980,"imageIndex":85},{"imageOffset":26556,"symbol":"std::__1::condition_variable::wait(std::__1::unique_lock<std::__1::mutex>&)","symbolLocation":32,"imageIndex":86},{"imageOffset":7038296,"imageIndex":0},{"imageOffset":7037708,"imageIndex":0},{"imageOffset":7037308,"imageIndex":0},{"imageOffset":27876,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":85},{"imageOffset":7376,"symbol":"thread_start","symbolLocation":8,"imageIndex":85}]},{"id":2570696,"frames":[{"imageOffset":17676,"symbol":"__psynch_cvwait","symbolLocation":8,"imageIndex":84},{"imageOffset":29108,"symbol":"_pthread_cond_wait","symbolLocation":980,"imageIndex":85},{"imageOffset":26708,"symbol":"std::__1::condition_variable::__do_timed_wait(std::__1::unique_lock<std::__1::mutex>&, std::__1::chrono::time_point<std::__1::chrono::system_clock, std::__1::chrono::duration<long long, std::__1::ratio<1l, 1000000000l>>>)","symbolLocation":104,"imageIndex":86},{"imageOffset":16081772,"symbol":"DiscordRPC::Ipc::Client::Run()","symbolLocation":416,"imageIndex":0},{"imageOffset":16092812,"imageIndex":0},{"imageOffset":27876,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":85},{"imageOffset":7376,"symbol":"thread_start","symbolLocation":8,"imageIndex":85}],"threadState":{"x":[{"value":260},{"value":0},{"value":0},{"value":0},{"value":0},{"value":160},{"value":15},{"value":999997916},{"value":6100430408},{"value":0},{"value":0},{"value":2},{"value":2},{"value":0},{"value":0},{"value":0},{"value":305},{"value":8201220920},{"value":0},{"value":521390231592},{"value":521390231656},{"value":6100431072},{"value":999997916},{"value":15},{"value":0},{"value":1536},{"value":1281},{"value":16000},{"value":18437520701672696841}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6561796532},"cpsr":{"value":1610616832},"fp":{"value":6100430528},"sp":{"value":6100430384},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6561527052},"far":{"value":0}}},{"id":2570697,"name":"org.libusb.device-hotplug","threadState":{"x":[{"value":268451845},{"value":21592279046},{"value":8589934592,"objc-selector":"serInteractionDetected\""},{"value":278189326729216},{"value":0},{"value":278189326729216},{"value":2},{"value":4294967295},{"value":0},{"value":17179869184},{"value":0},{"value":2},{"value":0},{"value":0},{"value":64771},{"value":0},{"value":18446744073709551569},{"value":4513955136},{"value":0},{"value":4294967295},{"value":2},{"value":278189326729216},{"value":0},{"value":278189326729216},{"value":21592279046},{"value":6101000136},{"value":8589934592,"objc-selector":"serInteractionDetected\""},{"value":18446744073709550527},{"value":4412409862,"symbolLocation":76998,"symbol":"Tegra::g_nx2_async_reports_issued"}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6561589472},"cpsr":{"value":4096},"fp":{"value":6100999984},"sp":{"value":6100999904},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6561512480},"far":{"value":0}},"frames":[{"imageOffset":3104,"symbol":"mach_msg2_trap","symbolLocation":8,"imageIndex":84},{"imageOffset":80096,"symbol":"mach_msg2_internal","symbolLocation":76,"imageIndex":84},{"imageOffset":39464,"symbol":"mach_msg_overwrite","symbolLocation":480,"imageIndex":84},{"imageOffset":4012,"symbol":"mach_msg","symbolLocation":24,"imageIndex":84},{"imageOffset":531144,"symbol":"__CFRunLoopServiceMachPort","symbolLocation":160,"imageIndex":79},{"imageOffset":525072,"symbol":"__CFRunLoopRun","symbolLocation":1172,"imageIndex":79},{"imageOffset":1420304,"symbol":"_CFRunLoopRunSpecificWithOptions","symbolLocation":536,"imageIndex":79},{"imageOffset":1016756,"symbol":"CFRunLoopRun","symbolLocation":64,"imageIndex":79},{"imageOffset":51536,"imageIndex":3},{"imageOffset":27876,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":85},{"imageOffset":7376,"symbol":"thread_start","symbolLocation":8,"imageIndex":85}]},{"id":2570698,"name":"ScanGCAdapter","threadState":{"x":[{"value":260},{"value":0},{"value":0},{"value":0},{"value":0},{"value":160},{"value":1},{"value":999997750},{"value":6101576920},{"value":0},{"value":0},{"value":2},{"value":2},{"value":0},{"value":0},{"value":0},{"value":305},{"value":8201220920},{"value":0},{"value":521393582200},{"value":6101577416},{"value":6101577952},{"value":999997750},{"value":1},{"value":0},{"value":256},{"value":1},{"value":1},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6561796532},"cpsr":{"value":1610616832},"fp":{"value":6101577040},"sp":{"value":6101576896},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6561527052},"far":{"value":0}},"frames":[{"imageOffset":17676,"symbol":"__psynch_cvwait","symbolLocation":8,"imageIndex":84},{"imageOffset":29108,"symbol":"_pthread_cond_wait","symbolLocation":980,"imageIndex":85},{"imageOffset":26708,"symbol":"std::__1::condition_variable::__do_timed_wait(std::__1::unique_lock<std::__1::mutex>&, std::__1::chrono::time_point<std::__1::chrono::system_clock, std::__1::chrono::duration<long long, std::__1::ratio<1l, 1000000000l>>>)","symbolLocation":104,"imageIndex":86},{"imageOffset":2909844,"imageIndex":0},{"imageOffset":10502332,"imageIndex":0},{"imageOffset":10481692,"imageIndex":0},{"imageOffset":10619988,"symbol":"InputCommon::GCAdapter::AdapterScanThread(std::__1::stop_token)","symbolLocation":228,"imageIndex":0},{"imageOffset":10627068,"imageIndex":0},{"imageOffset":27876,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":85},{"imageOffset":7376,"symbol":"thread_start","symbolLocation":8,"imageIndex":85}]},{"id":2570699,"name":"cemuhookWorker","threadState":{"x":[{"value":4},{"value":0},{"value":0},{"value":6102145376},{"value":128},{"value":6102145296},{"value":16},{"value":6102150256},{"value":521386972224},{"value":999740000},{"value":1000},{"value":60740500498956060},{"value":24000000},{"value":79026},{"value":255},{"value":16},{"value":363},{"value":8201220648},{"value":0},{"value":6102150848},{"value":521373332608},{"value":0},{"value":6102150736},{"value":521373332864},{"value":521373332824},{"value":1},{"value":4835703278458516699},{"value":1000000},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":4381940332},"cpsr":{"value":1610616832},"fp":{"value":6102150592},"sp":{"value":6102145264},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6561537996},"far":{"value":0}},"frames":[{"imageOffset":28620,"symbol":"kevent","symbolLocation":8,"imageIndex":84},{"imageOffset":10345068,"imageIndex":0},{"imageOffset":10336568,"imageIndex":0},{"imageOffset":10335832,"imageIndex":0},{"imageOffset":10311764,"imageIndex":0},{"imageOffset":10356756,"imageIndex":0},{"imageOffset":27876,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":85},{"imageOffset":7376,"symbol":"thread_start","symbolLocation":8,"imageIndex":85}]},{"id":2570701,"frames":[],"threadState":{"x":[{"value":6102724608},{"value":31495},{"value":6102188032},{"value":0},{"value":409604},{"value":18446744073709551615},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":0},"cpsr":{"value":4096},"fp":{"value":0},"sp":{"value":6102724608},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6561774780},"far":{"value":0}}},{"id":2570708,"name":"JoyconScanThread","threadState":{"x":[{"value":260},{"value":0},{"value":0},{"value":0},{"value":0},{"value":160},{"value":4},{"value":999996875},{"value":6104444040},{"value":0},{"value":0},{"value":2},{"value":2},{"value":0},{"value":0},{"value":0},{"value":305},{"value":8201220920},{"value":0},{"value":521393583160},{"value":6104444536},{"value":6104445152},{"value":999996875},{"value":4},{"value":0},{"value":256},{"value":1},{"value":1},{"value":34}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6561796532},"cpsr":{"value":1610616832},"fp":{"value":6104444160},"sp":{"value":6104444016},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6561527052},"far":{"value":0}},"frames":[{"imageOffset":17676,"symbol":"__psynch_cvwait","symbolLocation":8,"imageIndex":84},{"imageOffset":29108,"symbol":"_pthread_cond_wait","symbolLocation":980,"imageIndex":85},{"imageOffset":26708,"symbol":"std::__1::condition_variable::__do_timed_wait(std::__1::unique_lock<std::__1::mutex>&, std::__1::chrono::time_point<std::__1::chrono::system_clock, std::__1::chrono::duration<long long, std::__1::ratio<1l, 1000000000l>>>)","symbolLocation":104,"imageIndex":86},{"imageOffset":2909844,"imageIndex":0},{"imageOffset":10502332,"imageIndex":0},{"imageOffset":10481692,"imageIndex":0},{"imageOffset":10476696,"symbol":"InputCommon::Joycons::ScanThread(std::__1::stop_token)","symbolLocation":268,"imageIndex":0},{"imageOffset":10501864,"imageIndex":0},{"imageOffset":27876,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":85},{"imageOffset":7376,"symbol":"thread_start","symbolLocation":8,"imageIndex":85}]},{"id":2570710,"name":"Thread (pooled)","threadState":{"x":[{"value":260},{"value":0},{"value":512},{"value":0},{"value":0},{"value":160},{"value":29},{"value":999998000},{"value":6105017736},{"value":0},{"value":0},{"value":2},{"value":2},{"value":0},{"value":0},{"value":0},{"value":305},{"value":8201220920},{"value":0},{"value":521392161536},{"value":521392161600},{"value":6105018592},{"value":999998000},{"value":29},{"value":512},{"value":768},{"value":513},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6561796532},"cpsr":{"value":1610616832},"fp":{"value":6105017856},"sp":{"value":6105017712},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6561527052},"far":{"value":0}},"frames":[{"imageOffset":17676,"symbol":"__psynch_cvwait","symbolLocation":8,"imageIndex":84},{"imageOffset":29108,"symbol":"_pthread_cond_wait","symbolLocation":980,"imageIndex":85},{"imageOffset":1971652,"imageIndex":27},{"imageOffset":1970820,"imageIndex":27},{"imageOffset":1970624,"symbol":"QWaitCondition::wait(QMutex*, QDeadlineTimer)","symbolLocation":96,"imageIndex":27},{"imageOffset":1377800,"imageIndex":27},{"imageOffset":1947520,"imageIndex":27},{"imageOffset":27876,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":85},{"imageOffset":7376,"symbol":"thread_start","symbolLocation":8,"imageIndex":85}]},{"id":2570712,"name":"Thread (pooled)","threadState":{"x":[{"value":260},{"value":0},{"value":0},{"value":0},{"value":0},{"value":160},{"value":29},{"value":999999000},{"value":6105591176},{"value":0},{"value":0},{"value":2},{"value":2},{"value":0},{"value":0},{"value":0},{"value":305},{"value":8201220920},{"value":0},{"value":521403076224},{"value":521403076288},{"value":6105592032},{"value":999999000},{"value":29},{"value":0},{"value":256},{"value":1},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6561796532},"cpsr":{"value":1610616832},"fp":{"value":6105591296},"sp":{"value":6105591152},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6561527052},"far":{"value":0}},"frames":[{"imageOffset":17676,"symbol":"__psynch_cvwait","symbolLocation":8,"imageIndex":84},{"imageOffset":29108,"symbol":"_pthread_cond_wait","symbolLocation":980,"imageIndex":85},{"imageOffset":1971652,"imageIndex":27},{"imageOffset":1970820,"imageIndex":27},{"imageOffset":1970624,"symbol":"QWaitCondition::wait(QMutex*, QDeadlineTimer)","symbolLocation":96,"imageIndex":27},{"imageOffset":1377800,"imageIndex":27},{"imageOffset":1947520,"imageIndex":27},{"imageOffset":27876,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":85},{"imageOffset":7376,"symbol":"thread_start","symbolLocation":8,"imageIndex":85}]},{"id":2570726,"name":"Thread (pooled)","threadState":{"x":[{"value":260},{"value":0},{"value":24064},{"value":0},{"value":0},{"value":160},{"value":30},{"value":0},{"value":6106738056},{"value":0},{"value":0},{"value":2},{"value":2},{"value":0},{"value":0},{"value":0},{"value":305},{"value":8201220920},{"value":0},{"value":521403083520},{"value":521403083584},{"value":6106738912},{"value":0},{"value":30},{"value":24064},{"value":24320},{"value":24065},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6561796532},"cpsr":{"value":1610616832},"fp":{"value":6106738176},"sp":{"value":6106738032},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6561527052},"far":{"value":0}},"frames":[{"imageOffset":17676,"symbol":"__psynch_cvwait","symbolLocation":8,"imageIndex":84},{"imageOffset":29108,"symbol":"_pthread_cond_wait","symbolLocation":980,"imageIndex":85},{"imageOffset":1971652,"imageIndex":27},{"imageOffset":1970820,"imageIndex":27},{"imageOffset":1970624,"symbol":"QWaitCondition::wait(QMutex*, QDeadlineTimer)","symbolLocation":96,"imageIndex":27},{"imageOffset":1377800,"imageIndex":27},{"imageOffset":1947520,"imageIndex":27},{"imageOffset":27876,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":85},{"imageOffset":7376,"symbol":"thread_start","symbolLocation":8,"imageIndex":85}]},{"id":2570727,"name":"Thread (pooled)","threadState":{"x":[{"value":260},{"value":0},{"value":24064},{"value":0},{"value":0},{"value":160},{"value":29},{"value":999999000},{"value":6107311496},{"value":0},{"value":0},{"value":2},{"value":2},{"value":0},{"value":0},{"value":0},{"value":305},{"value":8201220920},{"value":0},{"value":521403085568},{"value":521403085632},{"value":6107312352},{"value":999999000},{"value":29},{"value":24064},{"value":24320},{"value":24065},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6561796532},"cpsr":{"value":1610616832},"fp":{"value":6107311616},"sp":{"value":6107311472},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6561527052},"far":{"value":0}},"frames":[{"imageOffset":17676,"symbol":"__psynch_cvwait","symbolLocation":8,"imageIndex":84},{"imageOffset":29108,"symbol":"_pthread_cond_wait","symbolLocation":980,"imageIndex":85},{"imageOffset":1971652,"imageIndex":27},{"imageOffset":1970820,"imageIndex":27},{"imageOffset":1970624,"symbol":"QWaitCondition::wait(QMutex*, QDeadlineTimer)","symbolLocation":96,"imageIndex":27},{"imageOffset":1377800,"imageIndex":27},{"imageOffset":1947520,"imageIndex":27},{"imageOffset":27876,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":85},{"imageOffset":7376,"symbol":"thread_start","symbolLocation":8,"imageIndex":85}]},{"id":2570728,"name":"Thread (pooled)","threadState":{"x":[{"value":260},{"value":0},{"value":24320},{"value":0},{"value":0},{"value":160},{"value":29},{"value":999998000},{"value":6107884936},{"value":0},{"value":256},{"value":1099511628034},{"value":1099511628034},{"value":256},{"value":0},{"value":1099511628032},{"value":305},{"value":8201220920},{"value":0},{"value":521403083264},{"value":521403083328},{"value":6107885792},{"value":999998000},{"value":29},{"value":24320},{"value":24576},{"value":24321},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6561796532},"cpsr":{"value":1610616832},"fp":{"value":6107885056},"sp":{"value":6107884912},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6561527052},"far":{"value":0}},"frames":[{"imageOffset":17676,"symbol":"__psynch_cvwait","symbolLocation":8,"imageIndex":84},{"imageOffset":29108,"symbol":"_pthread_cond_wait","symbolLocation":980,"imageIndex":85},{"imageOffset":1971652,"imageIndex":27},{"imageOffset":1970820,"imageIndex":27},{"imageOffset":1970624,"symbol":"QWaitCondition::wait(QMutex*, QDeadlineTimer)","symbolLocation":96,"imageIndex":27},{"imageOffset":1377800,"imageIndex":27},{"imageOffset":1947520,"imageIndex":27},{"imageOffset":27876,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":85},{"imageOffset":7376,"symbol":"thread_start","symbolLocation":8,"imageIndex":85}]},{"id":2570729,"name":"Thread (pooled)","threadState":{"x":[{"value":260},{"value":0},{"value":24320},{"value":0},{"value":0},{"value":160},{"value":29},{"value":999998000},{"value":6108458376},{"value":0},{"value":0},{"value":2},{"value":2},{"value":0},{"value":0},{"value":0},{"value":305},{"value":8201220920},{"value":0},{"value":521403082496},{"value":521403082560},{"value":6108459232},{"value":999998000},{"value":29},{"value":24320},{"value":24576},{"value":24321},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6561796532},"cpsr":{"value":1610616832},"fp":{"value":6108458496},"sp":{"value":6108458352},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6561527052},"far":{"value":0}},"frames":[{"imageOffset":17676,"symbol":"__psynch_cvwait","symbolLocation":8,"imageIndex":84},{"imageOffset":29108,"symbol":"_pthread_cond_wait","symbolLocation":980,"imageIndex":85},{"imageOffset":1971652,"imageIndex":27},{"imageOffset":1970820,"imageIndex":27},{"imageOffset":1970624,"symbol":"QWaitCondition::wait(QMutex*, QDeadlineTimer)","symbolLocation":96,"imageIndex":27},{"imageOffset":1377800,"imageIndex":27},{"imageOffset":1947520,"imageIndex":27},{"imageOffset":27876,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":85},{"imageOffset":7376,"symbol":"thread_start","symbolLocation":8,"imageIndex":85}]},{"id":2570779,"frames":[],"threadState":{"x":[{"value":6097563648},{"value":30483},{"value":6097027072},{"value":0},{"value":409604},{"value":18446744073709551615},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":0},"cpsr":{"value":4096},"fp":{"value":0},"sp":{"value":6097563648},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6561774780},"far":{"value":0}}},{"id":2570780,"frames":[],"threadState":{"x":[{"value":6103298048},{"value":72971},{"value":6102761472},{"value":0},{"value":409603},{"value":18446744073709551615},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":0},"cpsr":{"value":4096},"fp":{"value":0},"sp":{"value":6103298048},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6561774780},"far":{"value":0}}},{"id":2570871,"frames":[],"threadState":{"x":[{"value":6095843328},{"value":79119},{"value":6095306752},{"value":0},{"value":409604},{"value":18446744073709551615},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":0},"cpsr":{"value":4096},"fp":{"value":0},"sp":{"value":6095843328},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6561774780},"far":{"value":0}}},{"id":2570872,"frames":[],"threadState":{"x":[{"value":6096990208},{"value":66891},{"value":6096453632},{"value":0},{"value":409604},{"value":18446744073709551615},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":0},"cpsr":{"value":4096},"fp":{"value":0},"sp":{"value":6096990208},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6561774780},"far":{"value":0}}},{"id":2570874,"frames":[],"threadState":{"x":[{"value":6103871488},{"value":76811},{"value":6103334912},{"value":0},{"value":409604},{"value":18446744073709551615},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":0},"cpsr":{"value":4096},"fp":{"value":0},"sp":{"value":6103871488},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6561774780},"far":{"value":0}}},{"id":2570887,"frames":[],"threadState":{"x":[{"value":6106165248},{"value":68535},{"value":6105628672},{"value":0},{"value":409604},{"value":18446744073709551615},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":0},"cpsr":{"value":4096},"fp":{"value":0},"sp":{"value":6106165248},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6561774780},"far":{"value":0}}},{"id":2571071,"name":"HostTiming","threadState":{"x":[{"value":260},{"value":0},{"value":256},{"value":0},{"value":0},{"value":160},{"value":0},{"value":0},{"value":6099857080},{"value":0},{"value":0},{"value":2},{"value":2},{"value":0},{"value":0},{"value":0},{"value":305},{"value":8201220920},{"value":0},{"value":489227829496},{"value":489227829448},{"value":6099857632},{"value":0},{"value":0},{"value":256},{"value":512},{"value":257},{"value":50},{"value":11574427654092267681}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6561796532},"cpsr":{"value":1610616832},"fp":{"value":6099857200},"sp":{"value":6099857056},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6561527052},"far":{"value":0}},"frames":[{"imageOffset":17676,"symbol":"__psynch_cvwait","symbolLocation":8,"imageIndex":84},{"imageOffset":29108,"symbol":"_pthread_cond_wait","symbolLocation":980,"imageIndex":85},{"imageOffset":26556,"symbol":"std::__1::condition_variable::wait(std::__1::unique_lock<std::__1::mutex>&)","symbolLocation":32,"imageIndex":86},{"imageOffset":5615136,"imageIndex":0},{"imageOffset":27876,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":85},{"imageOffset":7376,"symbol":"thread_start","symbolLocation":8,"imageIndex":85}]},{"id":2571072,"frames":[{"imageOffset":3104,"symbol":"mach_msg2_trap","symbolLocation":8,"imageIndex":84},{"imageOffset":80096,"symbol":"mach_msg2_internal","symbolLocation":76,"imageIndex":84},{"imageOffset":39464,"symbol":"mach_msg_overwrite","symbolLocation":480,"imageIndex":84},{"imageOffset":4012,"symbol":"mach_msg","symbolLocation":24,"imageIndex":84},{"imageOffset":18098380,"imageIndex":0},{"imageOffset":18098704,"imageIndex":0},{"imageOffset":27876,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":85},{"imageOffset":7376,"symbol":"thread_start","symbolLocation":8,"imageIndex":85}],"threadState":{"x":[{"value":268451845},{"value":17179869190},{"value":4370},{"value":404495725092915},{"value":10333691314176},{"value":404495724969984},{"value":2072},{"value":0},{"value":0},{"value":17179869184},{"value":2072},{"value":0},{"value":2406},{"value":0},{"value":94179},{"value":0},{"value":18446744073709551569},{"value":8201229840},{"value":0},{"value":0},{"value":2072},{"value":404495724969984},{"value":10333691314176},{"value":404495725092915},{"value":17179869190},{"value":6243247952},{"value":4370},{"value":18446744073709550527},{"value":6}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6561589472},"cpsr":{"value":4096},"fp":{"value":6243245504},"sp":{"value":6243245424},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6561512480},"far":{"value":0}}}],
+  "usedImages" : [
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4371595264,
+    "CFBundleShortVersionString" : "",
+    "CFBundleIdentifier" : "com.yuzu-emu.yuzu",
+    "size" : 32063488,
+    "uuid" : "b58fee5a-cad1-3e87-969a-51979ccc665a",
+    "path" : "\/Applications\/eglantine.app\/Contents\/MacOS\/eglantine",
+    "name" : "eglantine",
+    "CFBundleVersion" : ""
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4426334208,
+    "CFBundleShortVersionString" : "6.12",
+    "CFBundleIdentifier" : "org.qt-project.QtCharts",
+    "size" : 884736,
+    "uuid" : "907a24a6-35df-36bc-b843-fad25312a780",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/QtCharts.framework\/Versions\/A\/QtCharts",
+    "name" : "QtCharts",
+    "CFBundleVersion" : "6.12.1"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4423106560,
+    "CFBundleShortVersionString" : "6.12",
+    "CFBundleIdentifier" : "org.qt-project.QtConcurrent",
+    "size" : 16384,
+    "uuid" : "025148d6-7fb7-307d-ac95-5a93ddd8b5e0",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/QtConcurrent.framework\/Versions\/A\/QtConcurrent",
+    "name" : "QtConcurrent",
+    "CFBundleVersion" : "6.12.1"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4423368704,
+    "size" : 98304,
+    "uuid" : "0fd95c30-6469-3c52-83ca-1059f9591751",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libusb-1.0.0.dylib",
+    "name" : "libusb-1.0.0.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4437917696,
+    "size" : 9437184,
+    "uuid" : "46955f54-53b6-39b8-932b-0a841dfa7490",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libavcodec.63.dylib",
+    "name" : "libavcodec.63.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4423548928,
+    "size" : 81920,
+    "uuid" : "1c09f0d1-c303-3ede-a975-1bd21428312f",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libavdevice.63.dylib",
+    "name" : "libavdevice.63.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4430921728,
+    "size" : 2392064,
+    "uuid" : "3cd87214-6bf9-3bcd-92ac-84d9849d7fe6",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libavfilter.12.dylib",
+    "name" : "libavfilter.12.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4433952768,
+    "size" : 2129920,
+    "uuid" : "b340ac75-f20c-308f-aecb-a2c759153a28",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libavformat.63.dylib",
+    "name" : "libavformat.63.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4427907072,
+    "size" : 573440,
+    "uuid" : "12e1acd6-0f45-3a44-8ed5-4f4b5ef28a8c",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libavutil.61.dylib",
+    "name" : "libavutil.61.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4423712768,
+    "size" : 81920,
+    "uuid" : "853e6268-0a0f-3d61-a215-ba8105abaf9f",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libswresample.7.dylib",
+    "name" : "libswresample.7.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4424613888,
+    "size" : 638976,
+    "uuid" : "b4d5dd97-cc74-3357-aad6-624ade0af4c9",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libswscale.10.dylib",
+    "name" : "libswscale.10.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4423860224,
+    "size" : 98304,
+    "uuid" : "c6669a11-2171-3bc8-ac5e-d71ef8b614d0",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libboost_filesystem.dylib",
+    "name" : "libboost_filesystem.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4424040448,
+    "size" : 16384,
+    "uuid" : "61e45a0e-6fab-311f-b405-4de929173d5e",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libboost_atomic.dylib",
+    "name" : "libboost_atomic.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4423188480,
+    "size" : 16384,
+    "uuid" : "5b601d68-8028-3cea-a5a8-ca0e2e30cbde",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libboost_context.dylib",
+    "name" : "libboost_context.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4424302592,
+    "size" : 81920,
+    "uuid" : "27904731-92d9-3fa4-8735-ee244f3023fd",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libfmt.12.dylib",
+    "name" : "libfmt.12.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4429758464,
+    "size" : 131072,
+    "uuid" : "4251071a-f8d8-3969-910b-705cd954ffb9",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/liblz4.1.dylib",
+    "name" : "liblz4.1.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4456349696,
+    "size" : 1884160,
+    "uuid" : "dd8f0a30-68ec-3713-9c31-4d868143916e",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libSDL3.0.dylib",
+    "name" : "libSDL3.0.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4424450048,
+    "size" : 65536,
+    "uuid" : "dc0ac550-a46e-31db-af8c-dd801f65500e",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libz.1.dylib",
+    "name" : "libz.1.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4436443136,
+    "size" : 606208,
+    "uuid" : "6af519c1-ed73-3bbd-bef4-43f6bd549a88",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libssl.3.dylib",
+    "name" : "libssl.3.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4462952448,
+    "size" : 3293184,
+    "uuid" : "11ab0b0b-d58d-3c6c-8fde-52fd3fb724db",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libcrypto.3.dylib",
+    "name" : "libcrypto.3.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4429938688,
+    "size" : 131072,
+    "uuid" : "590f161a-25b0-328f-9688-d054320fa38b",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libbrotlicommon.1.dylib",
+    "name" : "libbrotlicommon.1.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4454187008,
+    "size" : 589824,
+    "uuid" : "e437bb00-82ce-3bb9-ab31-e9de08a3d764",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libbrotlienc.1.dylib",
+    "name" : "libbrotlienc.1.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4424155136,
+    "size" : 49152,
+    "uuid" : "e564c703-d2f2-3382-b8cf-d810955185e8",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libbrotlidec.1.dylib",
+    "name" : "libbrotlidec.1.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4430118912,
+    "CFBundleShortVersionString" : "6.12",
+    "CFBundleIdentifier" : "org.qt-project.QtOpenGLWidgets",
+    "size" : 32768,
+    "uuid" : "411b549d-d9b7-386e-aa1e-5be88ec26f7e",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/QtOpenGLWidgets.framework\/Versions\/A\/QtOpenGLWidgets",
+    "name" : "QtOpenGLWidgets",
+    "CFBundleVersion" : "6.12.1"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4472963072,
+    "CFBundleShortVersionString" : "6.12",
+    "CFBundleIdentifier" : "org.qt-project.QtWidgets",
+    "size" : 4161536,
+    "uuid" : "54ec406f-7c67-3587-b009-b097d9d64011",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/QtWidgets.framework\/Versions\/A\/QtWidgets",
+    "name" : "QtWidgets",
+    "CFBundleVersion" : "6.12.1"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4437327872,
+    "CFBundleShortVersionString" : "6.12",
+    "CFBundleIdentifier" : "org.qt-project.QtOpenGL",
+    "size" : 376832,
+    "uuid" : "934baaa1-1d17-3007-a404-87d51b2501d1",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/QtOpenGL.framework\/Versions\/A\/QtOpenGL",
+    "name" : "QtOpenGL",
+    "CFBundleVersion" : "6.12.1"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4484612096,
+    "CFBundleShortVersionString" : "6.12",
+    "CFBundleIdentifier" : "org.qt-project.QtGui",
+    "size" : 4718592,
+    "uuid" : "578b5cab-0239-3cf7-a07f-f80a5267578e",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/QtGui.framework\/Versions\/A\/QtGui",
+    "name" : "QtGui",
+    "CFBundleVersion" : "6.12.1"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4478550016,
+    "CFBundleShortVersionString" : "6.12",
+    "CFBundleIdentifier" : "org.qt-project.QtCore",
+    "size" : 4243456,
+    "uuid" : "f630743c-f928-3c70-ad73-072e706d4956",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/QtCore.framework\/Versions\/A\/QtCore",
+    "name" : "QtCore",
+    "CFBundleVersion" : "6.12.1"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4458528768,
+    "size" : 1032192,
+    "uuid" : "2ff54d2a-bf4d-3707-a54a-aed78ee91245",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libglib-2.0.0.dylib",
+    "name" : "libglib-2.0.0.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4454842368,
+    "CFBundleShortVersionString" : "6.12",
+    "CFBundleIdentifier" : "org.qt-project.QtDBus",
+    "size" : 491520,
+    "uuid" : "6a94c7aa-7d86-332a-9005-2d70a15c2b25",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/QtDBus.framework\/Versions\/A\/QtDBus",
+    "name" : "QtDBus",
+    "CFBundleVersion" : "6.12.1"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4430233600,
+    "size" : 147456,
+    "uuid" : "7477c063-3048-3006-b32f-6a0c0451fce2",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libpng16.16.dylib",
+    "name" : "libpng16.16.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4460806144,
+    "size" : 933888,
+    "uuid" : "000edc03-8338-3b00-b6e4-01c7df322427",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libharfbuzz.0.dylib",
+    "name" : "libharfbuzz.0.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4430446592,
+    "size" : 65536,
+    "uuid" : "dcc7da10-6b70-39a5-bc61-c8c1ec420348",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libmd4c.0.dylib",
+    "name" : "libmd4c.0.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4459757568,
+    "size" : 540672,
+    "uuid" : "7c5bd7e6-b521-3ff8-add2-a2cf338b0253",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libfreetype.6.dylib",
+    "name" : "libfreetype.6.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4423270400,
+    "size" : 16384,
+    "uuid" : "dec74d42-62e2-3643-a2d7-bcaa8ade3ef4",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libgthread-2.0.0.dylib",
+    "name" : "libgthread-2.0.0.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4455497728,
+    "size" : 163840,
+    "uuid" : "d989156f-e9d3-3b0b-a4cc-d5a2ec16a5fb",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libintl.8.dylib",
+    "name" : "libintl.8.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4461854720,
+    "size" : 491520,
+    "uuid" : "62682f15-fa68-3f00-94fe-37639b916371",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libpcre2-8.0.dylib",
+    "name" : "libpcre2-8.0.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4455727104,
+    "size" : 196608,
+    "uuid" : "8a6a6e88-818b-34f9-b621-7d5091bf4d5e",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libdbus-1.3.dylib",
+    "name" : "libdbus-1.3.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4470112256,
+    "size" : 1802240,
+    "uuid" : "8841fa3f-ed94-327c-ac9a-277f84c78607",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libicui18n.79.dylib",
+    "name" : "libicui18n.79.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4490706944,
+    "size" : 1327104,
+    "uuid" : "1cc3dd2c-5159-396d-b75a-337658c5ff30",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libicuuc.79.dylib",
+    "name" : "libicuuc.79.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4526096384,
+    "size" : 33570816,
+    "uuid" : "73db9de8-16c9-332b-85e2-a36dd9fa5e19",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libicudata.79.dylib",
+    "name" : "libicudata.79.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4425744384,
+    "size" : 49152,
+    "uuid" : "a37dddd2-a19d-363b-b32a-90da247139e4",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libdouble-conversion.3.dylib",
+    "name" : "libdouble-conversion.3.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4430561280,
+    "size" : 32768,
+    "uuid" : "cdb9743e-4399-33d0-a9af-8667f7f00478",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libb2.1.dylib",
+    "name" : "libb2.1.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4467392512,
+    "size" : 458752,
+    "uuid" : "0572dec6-cc2f-3a22-a3e2-7e3cb3837a74",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libpcre2-16.0.dylib",
+    "name" : "libpcre2-16.0.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4468899840,
+    "size" : 688128,
+    "uuid" : "d0f196b4-3152-3a42-9ac3-f9a5c9b53cb8",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libssl.4.dylib",
+    "name" : "libssl.4.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4497047552,
+    "size" : 3522560,
+    "uuid" : "3275175d-e64b-3fb6-a42f-70a5b28f98c4",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libcrypto.4.dylib",
+    "name" : "libcrypto.4.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4483710976,
+    "size" : 737280,
+    "uuid" : "4a8d308c-5bfd-3d25-9bbf-5bd0a4adb139",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libzstd.1.dylib",
+    "name" : "libzstd.1.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4430790656,
+    "size" : 81920,
+    "uuid" : "6a793c2f-5759-3012-8ccc-7dc558236eaf",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libgraphite2.3.dylib",
+    "name" : "libgraphite2.3.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4494032896,
+    "size" : 1540096,
+    "uuid" : "d8f11def-0fbf-375d-8f65-b402e2599da1",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libvpx.12.dylib",
+    "name" : "libvpx.12.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4460380160,
+    "size" : 131072,
+    "uuid" : "1b6f406d-da60-3509-8f69-51f73b16e1f8",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/liblzma.5.dylib",
+    "name" : "liblzma.5.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4492427264,
+    "size" : 688128,
+    "uuid" : "6cb4f442-8d2d-350c-a45e-5d219c3f62fe",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libdav1d.7.dylib",
+    "name" : "libdav1d.7.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4462411776,
+    "size" : 163840,
+    "uuid" : "6d9587ec-205a-3573-8a72-cec524e533a2",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libmp3lame.0.dylib",
+    "name" : "libmp3lame.0.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4468277248,
+    "size" : 311296,
+    "uuid" : "1c7445f6-fb0e-33ea-8aa8-18597a9443ac",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libopus.0.dylib",
+    "name" : "libopus.0.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4504485888,
+    "size" : 2736128,
+    "uuid" : "7404ff92-07ed-3b15-b1b2-14ca8847c26e",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libSvtAv1Enc.4.dylib",
+    "name" : "libSvtAv1Enc.4.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4501667840,
+    "size" : 1179648,
+    "uuid" : "b916484f-5239-335b-b9fe-4e71261da16b",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libx264.165.dylib",
+    "name" : "libx264.165.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4515102720,
+    "size" : 6258688,
+    "uuid" : "b46dd5f2-dc75-3298-a694-cd4dab7fd179",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libx265.217.dylib",
+    "name" : "libx265.217.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4467916800,
+    "size" : 229376,
+    "uuid" : "10048eba-6dd5-3148-92e9-04c36add1e41",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libmpg123.0.dylib",
+    "name" : "libmpg123.0.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4507779072,
+    "size" : 212992,
+    "uuid" : "a29f9509-5876-379a-af9f-43bf2525d3be",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libvmaf.3.dylib",
+    "name" : "libvmaf.3.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4523474944,
+    "size" : 688128,
+    "uuid" : "9940aa27-2681-31a0-bf9d-778156d84c38",
+    "path" : "\/Applications\/eglantine.app\/Contents\/PlugIns\/platforms\/libqcocoa.dylib",
+    "name" : "libqcocoa.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 4470030336,
+    "size" : 49152,
+    "uuid" : "c7d2186b-cec3-36af-b45b-666f3843b773",
+    "path" : "\/usr\/lib\/libobjc-trampolines.dylib",
+    "name" : "libobjc-trampolines.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4504223744,
+    "size" : 147456,
+    "uuid" : "e1d3b57c-0a69-3e77-bce9-399794b11660",
+    "path" : "\/Applications\/eglantine.app\/Contents\/PlugIns\/styles\/libqmacstyle.dylib",
+    "name" : "libqmacstyle.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4504059904,
+    "size" : 32768,
+    "uuid" : "fa696619-5a60-3081-b060-6b19392fc4c1",
+    "path" : "\/Applications\/eglantine.app\/Contents\/PlugIns\/imageformats\/libqico.dylib",
+    "name" : "libqico.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 4514889728,
+    "CFBundleShortVersionString" : "2.0.0",
+    "CFBundleIdentifier" : "com.apple.iokit.IOHIDLib",
+    "size" : 49152,
+    "uuid" : "fdf55c73-7dc6-3778-a777-c2bd9e9189f3",
+    "path" : "\/System\/Library\/Extensions\/IOHIDFamily.kext\/Contents\/PlugIns\/IOHIDLib.plugin\/Contents\/MacOS\/IOHIDLib",
+    "name" : "IOHIDLib",
+    "CFBundleVersion" : "2.0.0"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4523032576,
+    "size" : 32768,
+    "uuid" : "50acab2d-8938-35ba-a023-559c60593067",
+    "path" : "\/Applications\/eglantine.app\/Contents\/PlugIns\/imageformats\/libqgif.dylib",
+    "name" : "libqgif.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4523130880,
+    "size" : 32768,
+    "uuid" : "5f8f6b55-d84f-3f3e-8a15-0be43c16472b",
+    "path" : "\/Applications\/eglantine.app\/Contents\/PlugIns\/imageformats\/libqwbmp.dylib",
+    "name" : "libqwbmp.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4811194368,
+    "size" : 32768,
+    "uuid" : "920bdd34-47ca-331a-8ef2-b346934ab2e2",
+    "path" : "\/Applications\/eglantine.app\/Contents\/PlugIns\/imageformats\/libqwebp.dylib",
+    "name" : "libqwebp.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4523229184,
+    "size" : 16384,
+    "uuid" : "bf9af5c4-00bb-3529-9ae5-664a9fb2d0d9",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libwebpdemux.2.dylib",
+    "name" : "libwebpdemux.2.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4811292672,
+    "size" : 32768,
+    "uuid" : "1265aae0-48f0-397e-b700-a6b412288eb5",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libwebpmux.3.dylib",
+    "name" : "libwebpmux.3.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4811702272,
+    "size" : 262144,
+    "uuid" : "43d2cc31-59bf-35ba-aad9-3516dbb13540",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libwebp.7.dylib",
+    "name" : "libwebp.7.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4811374592,
+    "size" : 16384,
+    "uuid" : "47376e2c-c544-37ef-bd5d-040a84a1d83f",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libsharpyuv.0.dylib",
+    "name" : "libsharpyuv.0.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4811456512,
+    "size" : 32768,
+    "uuid" : "562bd91a-a0e4-3bfd-8299-8551b84f4b4b",
+    "path" : "\/Applications\/eglantine.app\/Contents\/PlugIns\/imageformats\/libqmacheif.dylib",
+    "name" : "libqmacheif.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4812029952,
+    "size" : 49152,
+    "uuid" : "899d6a79-dc85-3137-86af-b05f19bce97f",
+    "path" : "\/Applications\/eglantine.app\/Contents\/PlugIns\/imageformats\/libqjpeg.dylib",
+    "name" : "libqjpeg.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4812619776,
+    "size" : 393216,
+    "uuid" : "def4f136-56ef-370d-9e0b-d9b151464a3b",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libjpeg.8.dylib",
+    "name" : "libjpeg.8.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4812161024,
+    "size" : 49152,
+    "uuid" : "f666ef63-4d19-35c7-b72d-1f6c19c462e0",
+    "path" : "\/Applications\/eglantine.app\/Contents\/PlugIns\/imageformats\/libqtiff.dylib",
+    "name" : "libqtiff.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4813586432,
+    "size" : 425984,
+    "uuid" : "bad662af-1dab-3278-84d5-96dd88e3369a",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libtiff.6.dylib",
+    "name" : "libtiff.6.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4811554816,
+    "size" : 32768,
+    "uuid" : "cb38538a-03ee-3bc7-a734-68ae7963c686",
+    "path" : "\/Applications\/eglantine.app\/Contents\/PlugIns\/imageformats\/libqicns.dylib",
+    "name" : "libqicns.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4812275712,
+    "size" : 32768,
+    "uuid" : "947b7873-2f52-3e40-a05b-baa845968657",
+    "path" : "\/Applications\/eglantine.app\/Contents\/PlugIns\/imageformats\/libqtga.dylib",
+    "name" : "libqtga.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4812374016,
+    "size" : 32768,
+    "uuid" : "61748257-3983-3dbb-87e8-8b71e2cab1b2",
+    "path" : "\/Applications\/eglantine.app\/Contents\/PlugIns\/imageformats\/libqmacjp2.dylib",
+    "name" : "libqmacjp2.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4828774400,
+    "size" : 3473408,
+    "uuid" : "c658b154-34ec-3ecd-840b-3b9bd4e8083f",
+    "path" : "\/Applications\/eglantine.app\/Contents\/Frameworks\/libMoltenVK.dylib",
+    "name" : "libMoltenVK.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6630227968,
+    "CFBundleShortVersionString" : "6.9",
+    "CFBundleIdentifier" : "com.apple.CoreFoundation",
+    "size" : 4797232,
+    "uuid" : "0e72be04-5c19-3f5d-9809-94553e6a31f0",
+    "path" : "\/System\/Library\/Frameworks\/CoreFoundation.framework\/Versions\/A\/CoreFoundation",
+    "name" : "CoreFoundation",
+    "CFBundleVersion" : "5027.1.8"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6805852160,
+    "CFBundleShortVersionString" : "2.1.1",
+    "CFBundleIdentifier" : "com.apple.HIToolbox",
+    "size" : 3049880,
+    "uuid" : "104d7526-4f30-390b-9c29-e1edd3e77aa5",
+    "path" : "\/System\/Library\/Frameworks\/Carbon.framework\/Versions\/A\/Frameworks\/HIToolbox.framework\/Versions\/A\/HIToolbox",
+    "name" : "HIToolbox"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6727688192,
+    "CFBundleShortVersionString" : "6.9",
+    "CFBundleIdentifier" : "com.apple.AppKit",
+    "size" : 23873264,
+    "uuid" : "84d3429a-075d-366d-95d1-36b2d44e8b5d",
+    "path" : "\/System\/Library\/Frameworks\/AppKit.framework\/Versions\/C\/AppKit",
+    "name" : "AppKit",
+    "CFBundleVersion" : "2775.20.133"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6560722944,
+    "size" : 785540,
+    "uuid" : "d8104ed6-185e-3a2f-ad71-b91eddbe2598",
+    "path" : "\/usr\/lib\/dyld",
+    "name" : "dyld"
+  },
+  {
+    "size" : 0,
+    "source" : "A",
+    "base" : 0,
+    "uuid" : "00000000-0000-0000-0000-000000000000"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6561509376,
+    "size" : 256604,
+    "uuid" : "f2bceb9a-0fec-3c92-b6ea-8e37157050a8",
+    "path" : "\/usr\/lib\/system\/libsystem_kernel.dylib",
+    "name" : "libsystem_kernel.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6561767424,
+    "size" : 51372,
+    "uuid" : "d5e656b3-84b5-368d-a6e7-ccc1a736fb75",
+    "path" : "\/usr\/lib\/system\/libsystem_pthread.dylib",
+    "name" : "libsystem_pthread.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6645493760,
+    "size" : 610356,
+    "uuid" : "29ff7149-ab23-3dec-8da3-39e2cb145f89",
+    "path" : "\/usr\/lib\/libc++.1.dylib",
+    "name" : "libc++.1.dylib"
+  }
+],
+  "sharedCache" : {
+  "base" : 6555975680,
+  "size" : 7712440320,
+  "uuid" : "c208f2eb-29b0-3d9e-ba56-45fd90e37b16"
+},
+  "vmSummary" : "ReadOnly portion of Libraries: Total=3.1G resident=0K(0%) swapped_out_or_unallocated=3.1G(100%)\nWritable regions: Total=1.2G written=1426K(0%) resident=1426K(0%) swapped_out=0K(0%) unallocated=1.2G(100%)\n\n                                VIRTUAL   REGION \nREGION TYPE                        SIZE    COUNT (non-coalesced) \n===========                     =======  ======= \nAccelerate Framework               128K        1 \nActivity Tracing                   256K        1 \nColorSync                           16K        1 \nCoreAnimation                      880K       52 \nCoreGraphics                        80K        5 \nCoreUI Image Data                 1312K       10 \nDyld Private Memory                672K        6 \nFoundation                          16K        1 \nGuard                            385.0G        1 \nMalloc                           421.5M       84 \nMalloc Guard Page                 3840K        4 \nOS Alloc Once                       32K        1 \nStack                             20.7M       25 \nStack Guard                       56.4M       25 \nUntagged                         768.5M       20 \nUntagged (reserved)                1.0G        2         reserved VM address space (unallocated)\n__AUTH                            5690K      540 \n__AUTH_CONST                     100.5M     1063 \n__CTF                               824        1 \n__DATA                            59.2M     1101 \n__DATA_CONST                      42.6M     1144 \n__DATA_DIRTY                      16.5M     1007 \n__FONT_DATA                        2352        1 \n__LINKEDIT                         1.6G       80 \n__OBJC_RO                        118.5M        1 \n__OBJC_RW                         2740K        1 \n__TEXT                             1.5G     1234 \n__TPRO_CONST                       132K        4 \nmapped file                      298.9M       33 \npage table in kernel              1426K        1 \nshared memory                     1440K       19 \n===========                     =======  ======= \nTOTAL                            391.0G     6469 \nTOTAL, minus reserved VM space   390.0G     6469 \n",
+  "legacyInfo" : {
+  "threadTriggered" : {
+    "queue" : "com.apple.main-thread"
+  }
+},
+  "logWritingSignature" : "d78c2a8620585e3fdf186779e6b340385c1e83f6",
+  "bug_type" : "309",
+  "roots_installed" : 0,
+  "trmStatus" : 1,
+  "trialInfo" : {
+  "rollouts" : [
+    {
+      "rolloutId" : "67648e5334a82511f4acf879",
+      "factorPackIds" : [
+
+      ],
+      "deploymentId" : 240000008
+    },
+    {
+      "rolloutId" : "66d35d7fe4d6bf7664f40ddf",
+      "factorPackIds" : [
+        "68c1a34bd359577bbe8f2182"
+      ],
+      "deploymentId" : 240000068
+    }
+  ],
+  "experiments" : [
+
+  ]
+}
+}
+
+Model: MacBookPro18,3, BootROM 20457.41.3, proc 8:0:6:2 processors, 16 GB, SMC 
+Graphics: Apple M1 Pro, Apple M1 Pro, Built-In
+Display: Color LCD, 3024 x 1964 Retina, Main, MirrorOff, Online
+Memory Module: LPDDR5, Samsung
+AirPort: spairport_wireless_card_type_wifi (0x14E4, 0x4387), wl0: Aug 11 2026 16:07:12 version 20.10.1215.0.8.7.211 FWID 01-46bb1917
+IO80211_driverkit-1587.10 "IO80211_driverkit-1587.10" Oct  3 2026 14:53:06
+AirPort: 
+Bluetooth: Version (null), 0 services, 0 devices, 0 incoming serial ports
+Network Service: Wi-Fi, AirPort, en0
+Thunderbolt Bus: MacBook Pro, Apple Inc.
+Thunderbolt Bus: MacBook Pro, Apple Inc.
+Thunderbolt Bus: MacBook Pro, Apple Inc.
