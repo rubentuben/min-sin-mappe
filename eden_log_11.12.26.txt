@@ -1,0 +1,357 @@
+[   0.000488] Frontend <Info> qt_common/qt_common.cpp:245:Init: Eglantine Version: Eglantine nx2 - v1.0.1
+[   0.000523] Frontend <Info> qt_common/qt_common.cpp:174:LogRuntimes: Qt Compile: 6.12.1 Runtime: 6.12.1
+[   0.000524] Frontend <Info> qt_common/qt_common.cpp:266:Init: Host CPU Threads: 8
+[   0.000545] Frontend <Info> qt_common/qt_common.cpp:267:Init: Host OS: macOS Golden Gate (27.2.1)
+[   0.000563] Frontend <Info> qt_common/qt_common.cpp:269:Init: Host RAM: 16.00 GiB
+[   0.000563] Frontend <Info> qt_common/qt_common.cpp:270:Init: Host Swap: 0.00 GiB
+[   0.001922] Config <Info> frontend_common/config.cpp:107:WriteToIni: Writing Global configuration to: /Users/user/.config/eglantine/qt-config.ini
+[   0.004379] Config <Info> frontend_common/config.cpp:107:WriteToIni: Writing Global configuration to: /Users/user/.config/eglantine/qt-config.ini
+[   0.085830] Input <Info> input_common/drivers/udp_client.cpp:162:UDPClient: Udp Initialization started
+[   0.085981] Input <Info> input_common/drivers/udp_client.cpp:362:StartCommunication: Starting communication with UDP input server on 127.0.0.1:26760
+[   0.123277] Input <Info> input_common/drivers/joycon.cpp:25:Joycons: Joycon driver Initialization started
+[   0.165648] Frontend <Info> qt_common/game_list/worker.cpp:658:run: Discovery: candidates=1 directories=1 skipped_romfs=0 errors=0 cancelled=false
+[   0.218364] Frontend <Warning> yuzu/main_window.cpp:5963:OnCheckFirmwareDecryption: Decryption keys are missing: NCA, NSP and XCI games need them
+[   0.218383] Service.FS <Info> core/file_sys/system_archive/system_archive.cpp:101:SynthesizeSystemArchive: Synthesizing system archive 'SystemVersion' (0x100000000000809).
+[   0.218398] Common.Filesystem <Warning> core/file_sys/system_archive/system_version.cpp:15:SystemVersion: called, using hardcoded firmware version: c2663accb7490a6ccfe9bc4dfd120ca215490525, NintendoSDK Firmware for NX 23.0.0-4.0
+[   0.218417] Service.FS <Info> core/file_sys/system_archive/system_archive.cpp:105:SynthesizeSystemArchive:     - System archive generation successful!
+[   0.218421] Frontend <Info> yuzu/main_window.cpp:6038:SetFirmwareVersion: Installed firmware: No firmware available
+[   0.291003] Frontend <Info> qt_common/game_list/worker.cpp:670:run: Game discovery finished: elapsed_ms=125 watched=1 cancelled=true
+[   0.291518] Frontend <Info> qt_common/game_list/worker.cpp:658:run: Discovery: candidates=1 directories=1 skipped_romfs=0 errors=0 cancelled=false
+[   0.296042] Render.Vulkan <Error> video_core/vulkan_common/vulkan_instance.cpp:39:AreExtensionsSupported: Required instance extension VK_KHR_portability_enumeration is not available
+[   0.421308] Frontend <Info> qt_common/game_list/worker.cpp:670:run: Game discovery finished: elapsed_ms=130 watched=1 cancelled=false
+[   0.591378] Frontend <Info> qt_common/game_list/model.cpp:206:RefreshGameDirectory: Change detected in the games directory. Reloading game list.
+[   0.592074] Frontend <Info> qt_common/game_list/worker.cpp:658:run: Discovery: candidates=1 directories=1 skipped_romfs=0 errors=0 cancelled=false
+[   0.726668] Frontend <Info> qt_common/game_list/worker.cpp:670:run: Game discovery finished: elapsed_ms=134 watched=1 cancelled=false
+[   7.216780] Render.Vulkan <Info> video_core/shader_warm/shader_warm_builder.cpp:556:BuildWarmFilesWith: Shader precache build: 2916 archives, 4 zstd dictionaries
+[  11.139227] Render.Vulkan <Info> video_core/shader_warm/shader_warm_builder.cpp:683:BuildWarmFilesWith: Shader precache build for 0400486024dec000: 4799 compute entries, 13 programs skipped, 0 archive and 17456 member errors, 4.0 s
+[  19.732847] Frontend <Info> yuzu/main_window.cpp:2639:BootGame: Eglantine starting...
+[  19.734110] Config <Info> frontend_common/config.cpp:107:WriteToIni: Writing Global configuration to: /Users/user/.config/eglantine/qt-config.ini
+[  19.739705] Config <Info> frontend_common/config.cpp:107:WriteToIni: Writing Global configuration to: /Users/user/.config/eglantine/qt-config.ini
+[  19.848212] Config <Info> frontend_common/config.cpp:107:WriteToIni: Writing Game Specific configuration to: /Users/user/.config/eglantine/custom/0400486024DEC000.ini
+[  19.848460] Config <Info> frontend_common/config.cpp:107:WriteToIni: Writing Game Specific configuration to: /Users/user/.config/eglantine/custom/0400486024DEC000.ini
+[  23.391729] Config <Info> frontend_common/config.cpp:107:WriteToIni: Writing Global configuration to: /Users/user/.config/eglantine/qt-config.ini
+[  23.395020] Config <Info> frontend_common/config.cpp:107:WriteToIni: Writing Global configuration to: /Users/user/.config/eglantine/qt-config.ini
+[  23.396624] Config <Info> yuzu/main_window.cpp:2698:BootGame: Recommended settings for 0400486024DEC000 accepted: true (3 selected)
+[  23.396640] Config <Info> yuzu/main_window.cpp:2707:BootGame: Applied recommended settings for 0400486024DEC000 after per-game configuration
+[  23.397709] Config <Info> common/settings.cpp:117:LogSettings: Eden Configuration:
+[  23.397712] Config <Info> common/settings.cpp:119:LogSettings: M- Debugging.gpu_log_shader_dumps: true
+[  23.397714] Config <Info> common/settings.cpp:119:LogSettings: M- Debugging.gpu_log_level: All
+[  23.397714] Config <Info> common/settings.cpp:119:LogSettings: M- Debugging.serial_unit: 2361668797
+[  23.397715] Config <Info> common/settings.cpp:119:LogSettings: M- Debugging.serial_battery: 913643909
+[  23.397716] Config <Info> common/settings.cpp:119:LogSettings: MC System.use_docked_mode: Docked
+[  23.397717] Config <Info> common/settings.cpp:119:LogSettings: MC Renderer.gpu_accuracy: Low
+[  23.397718] Config <Info> common/settings.cpp:119:LogSettings: MC Renderer.use_vsync: FifoRelaxed
+[  23.397718] Config <Info> common/settings.cpp:119:LogSettings: -- Audio.output_engine: auto
+[  23.397719] Config <Info> common/settings.cpp:119:LogSettings: -- Audio.output_device: auto
+[  23.397720] Config <Info> common/settings.cpp:119:LogSettings: -- Audio.input_device: auto
+[  23.397721] Config <Info> common/settings.cpp:119:LogSettings: -- Audio.volume: 100
+[  23.397722] Config <Info> common/settings.cpp:119:LogSettings: -- Audio.audio_muted: false
+[  23.397722] Config <Info> common/settings.cpp:119:LogSettings: -- Audio.dump_audio_commands: false
+[  23.397723] Config <Info> common/settings.cpp:119:LogSettings: -- Core.use_multi_core: true
+[  23.397724] Config <Info> common/settings.cpp:119:LogSettings: -- Core.memory_layout_mode: Memory_4Gb
+[  23.397725] Config <Info> common/settings.cpp:119:LogSettings: -- Core.use_speed_limit: true
+[  23.397726] Config <Info> common/settings.cpp:119:LogSettings: -- Core.speed_limit: 100
+[  23.397726] Config <Info> common/settings.cpp:119:LogSettings: -- Core.slow_speed_limit: 50
+[  23.397727] Config <Info> common/settings.cpp:119:LogSettings: -- Core.turbo_speed_limit: 200
+[  23.397808] Config <Info> common/settings.cpp:119:LogSettings: -- Core.current_speed_mode: Standard
+[  23.397810] Config <Info> common/settings.cpp:119:LogSettings: -- Core.sync_core_speed: false
+[  23.397810] Config <Info> common/settings.cpp:119:LogSettings: -- Cpu.cpu_backend: Dynarmic
+[  23.397811] Config <Info> common/settings.cpp:119:LogSettings: -- Cpu.cpu_accuracy: Auto
+[  23.397812] Config <Info> common/settings.cpp:119:LogSettings: -- Cpu.use_custom_cpu_ticks: false
+[  23.397813] Config <Info> common/settings.cpp:119:LogSettings: -- Cpu.cpu_ticks: 16000
+[  23.397813] Config <Info> common/settings.cpp:119:LogSettings: -- Cpu.prefer_3d_vcache: true
+[  23.397814] Config <Info> common/settings.cpp:119:LogSettings: -- Cpu.cpuopt_page_tables: true
+[  23.397815] Config <Info> common/settings.cpp:119:LogSettings: -- Cpu.cpuopt_block_linking: true
+[  23.397816] Config <Info> common/settings.cpp:119:LogSettings: -- Cpu.cpuopt_return_stack_buffer: true
+[  23.397817] Config <Info> common/settings.cpp:119:LogSettings: -- Cpu.cpuopt_fast_dispatcher: true
+[  23.397818] Config <Info> common/settings.cpp:119:LogSettings: -- Cpu.cpuopt_context_elimination: true
+[  23.397818] Config <Info> common/settings.cpp:119:LogSettings: -- Cpu.cpuopt_const_prop: true
+[  23.397819] Config <Info> common/settings.cpp:119:LogSettings: -- Cpu.cpuopt_misc_ir: true
+[  23.397820] Config <Info> common/settings.cpp:119:LogSettings: -- Cpu.cpuopt_reduce_misalign_checks: true
+[  23.397821] Config <Info> common/settings.cpp:119:LogSettings: -- Cpu.cpuopt_fastmem: true
+[  23.397821] Config <Info> common/settings.cpp:119:LogSettings: -- Cpu.cpuopt_fastmem_exclusives: true
+[  23.397822] Config <Info> common/settings.cpp:119:LogSettings: -- Cpu.cpuopt_recompile_exclusives: true
+[  23.397823] Config <Info> common/settings.cpp:119:LogSettings: -- Cpu.cpuopt_ignore_memory_aborts: true
+[  23.397824] Config <Info> common/settings.cpp:119:LogSettings: -- Cpu.cpuopt_unsafe_host_mmu: true
+[  23.397825] Config <Info> common/settings.cpp:119:LogSettings: -- Cpu.cpuopt_unsafe_unfuse_fma: true
+[  23.397825] Config <Info> common/settings.cpp:119:LogSettings: -- Cpu.cpuopt_unsafe_reduce_fp_error: true
+[  23.397826] Config <Info> common/settings.cpp:119:LogSettings: -- Cpu.cpuopt_unsafe_ignore_standard_fpcr: true
+[  23.397827] Config <Info> common/settings.cpp:119:LogSettings: -- Cpu.cpuopt_unsafe_inaccurate_nan: true
+[  23.397828] Config <Info> common/settings.cpp:119:LogSettings: -- Cpu.cpuopt_unsafe_fastmem_check: true
+[  23.397828] Config <Info> common/settings.cpp:119:LogSettings: -- Cpu.cpuopt_unsafe_ignore_global_monitor: true
+[  23.397829] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.backend: Vulkan
+[  23.397830] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.vulkan_device: 0
+[  23.397831] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.graphics_path: Emulated
+[  23.397832] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.nvn_in_pass_queries: true
+[  23.397832] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.nvn_pipeline_library: true
+[  23.397833] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.nvn_sync_diet: true
+[  23.397834] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.nvn_shader_refresh: false
+[  23.397835] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.resolution_setup: Res1X
+[  23.397836] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.scaling_filter: ScaleForce
+[  23.397837] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.fsr_sharpening_slider: 25
+[  23.397837] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.nvidia_dlss: false
+[  23.397838] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.nvidia_dlss_quality: Quality
+[  23.397839] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.aspect_ratio: R16_9
+[  23.397840] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.anti_aliasing: Fxaa
+[  23.397850] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.post_shader_chain: 
+[  23.397852] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.post_shader_preset: 
+[  23.397852] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.post_shader_enabled: true
+[  23.397853] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.frame_gen: false
+[  23.397854] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.frame_gen_type: Fsr3
+[  23.397855] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.frame_gen_multiplier: 2
+[  23.397856] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.frame_gen_target_rate: 0
+[  23.397856] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.frame_gen_flow_scale_auto: true
+[  23.397857] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.frame_gen_flow_scale: 75
+[  23.397858] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.frame_gen_queue_target: 0
+[  23.397859] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.frame_gen_dump_flow: false
+[  23.397860] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.use_asynchronous_gpu_emulation: true
+[  23.397860] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.fullscreen_mode: Exclusive
+[  23.397861] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.fullscreen_on_launch: false
+[  23.397862] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.bg_red: 0
+[  23.397863] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.bg_green: 0
+[  23.397864] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.bg_blue: 0
+[  23.397865] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.dma_accuracy: Default
+[  23.397865] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.gpu_fence_behavior: Default
+[  23.397866] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.vram_usage_mode: Conservative
+[  23.397867] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.vram_reserve_mib: -1
+[  23.397868] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.nvdec_emulation: Gpu
+[  23.397869] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.max_anisotropy: Automatic
+[  23.397869] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.accelerate_astc: Gpu
+[  23.397870] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.frame_pacing_mode: Target_Auto
+[  23.397871] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.astc_recompression: Bc3
+[  23.397872] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.nvn_smart_bc: true
+[  23.397872] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.sync_memory_operations: false
+[  23.397873] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.force_max_clock: false
+[  23.397874] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.use_disk_shader_cache: true
+[  23.397875] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.use_vulkan_driver_pipeline_cache: true
+[  23.397876] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.mesh_shader_mode: Auto
+[  23.397876] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.graphics_pipeline_library: false
+[  23.397877] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.force_maxwell_vertex: false
+[  23.397878] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.private_driver_shader_cache: true
+[  23.397879] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.driver_shader_cache_size: 10
+[  23.397880] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.enable_compute_pipelines: false
+[  23.397881] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.use_video_framerate: false
+[  23.397881] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.mkw_30fps: false
+[  23.397882] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.mkw_dynamic_fps: false
+[  23.397892] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.hyrule_dynamic_fps: false
+[  23.397893] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.hyrule_30fps: false
+[  23.397894] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.yoshi_sync_movie_submits: true
+[  23.397894] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.use_reactive_flushing: true
+[  23.397895] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.barrier_feedback_loops: true
+[  23.397896] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.enable_buffer_history: false
+[  23.397897] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.skip_cpu_inner_invalidation: false
+[  23.397898] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.async_presentation: false
+[  23.397899] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.fix_bloom_effects: false
+[  23.397899] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.emulate_bgr565: false
+[  23.397900] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.use_asynchronous_shaders: true
+[  23.397901] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.gpu_unswizzle_texture_size: Large
+[  23.397902] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.gpu_unswizzle_stream_size: Medium
+[  23.397903] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.gpu_unswizzle_chunk_size: Medium
+[  23.397903] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.gpu_unswizzle_enabled: false
+[  23.397904] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.dyna_state: Disabled
+[  23.397905] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.sample_shading_fraction: 0
+[  23.397906] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.vertex_input_dynamic_state: true
+[  23.397907] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.debug: false
+[  23.397907] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.shader_feedback: false
+[  23.397908] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.nsight_aftermath: false
+[  23.397909] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.disable_shader_loop_safety_checks: false
+[  23.397910] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.renderdoc_hotkey: false
+[  23.397911] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.disable_buffer_reorder: false
+[  23.397912] Config <Info> common/settings.cpp:119:LogSettings: -- System.fast_cpu_time: Normal
+[  23.397912] Config <Info> common/settings.cpp:119:LogSettings: -- System.fast_gpu_time: Boost
+[  23.397913] Config <Info> common/settings.cpp:119:LogSettings: -- System.language_index: EnglishAmerican
+[  23.397914] Config <Info> common/settings.cpp:119:LogSettings: -- System.region_index: Usa
+[  23.397915] Config <Info> common/settings.cpp:119:LogSettings: -- System.time_zone_index: Auto
+[  23.397915] Config <Info> common/settings.cpp:119:LogSettings: -- System.custom_rtc_enabled: false
+[  23.397916] Config <Info> common/settings.cpp:119:LogSettings: -- System.custom_rtc: 0
+[  23.397917] Config <Info> common/settings.cpp:119:LogSettings: -- System.custom_rtc_offset: 0
+[  23.397918] Config <Info> common/settings.cpp:119:LogSettings: -- System.rng_seed_enabled: false
+[  23.397919] Config <Info> common/settings.cpp:119:LogSettings: -- System.rng_seed: 0
+[  23.397919] Config <Info> common/settings.cpp:119:LogSettings: -- System.device_name: Eglantine
+[  23.397920] Config <Info> common/settings.cpp:119:LogSettings: -- System.current_user: 0
+[  23.397921] Config <Info> common/settings.cpp:119:LogSettings: -- System.sound_index: Stereo
+[  23.397922] Config <Info> common/settings.cpp:119:LogSettings: -- Data Storage.use_virtual_sd: true
+[  23.397922] Config <Info> common/settings.cpp:119:LogSettings: -- Data Storage.gamecard_inserted: false
+[  23.397923] Config <Info> common/settings.cpp:119:LogSettings: -- Data Storage.gamecard_current_game: false
+[  23.397924] Config <Info> common/settings.cpp:119:LogSettings: -- Data Storage.gamecard_path: 
+[  23.397936] Config <Info> common/settings.cpp:119:LogSettings: -- Data Storage.ext_content_from_game_dirs: true
+[  23.397937] Config <Info> common/settings.cpp:119:LogSettings: -- Debugging.use_gdbstub: false
+[  23.397938] Config <Info> common/settings.cpp:119:LogSettings: -- Debugging.gdbstub_port: 6543
+[  23.397939] Config <Info> common/settings.cpp:119:LogSettings: -- Debugging.enable_mcp_server: false
+[  23.397940] Config <Info> common/settings.cpp:119:LogSettings: -- Debugging.mcp_port: 6544
+[  23.397940] Config <Info> common/settings.cpp:119:LogSettings: -- Debugging.mcp_allow_writes: false
+[  23.397941] Config <Info> common/settings.cpp:119:LogSettings: -- Debugging.mcp_debug_server: false
+[  23.397942] Config <Info> common/settings.cpp:119:LogSettings: -- Debugging.mcp_debug_server_port: 6545
+[  23.397943] Config <Info> common/settings.cpp:119:LogSettings: -- Debugging.program_args: 
+[  23.397943] Config <Info> common/settings.cpp:119:LogSettings: -- Debugging.dump_exefs: false
+[  23.397944] Config <Info> common/settings.cpp:119:LogSettings: -- Debugging.dump_nso: false
+[  23.397945] Config <Info> common/settings.cpp:119:LogSettings: -- Debugging.enable_fs_access_log: false
+[  23.397946] Config <Info> common/settings.cpp:119:LogSettings: -- Debugging.reporting_services: false
+[  23.397947] Config <Info> common/settings.cpp:119:LogSettings: -- Debugging.quest_flag: false
+[  23.397947] Config <Info> common/settings.cpp:119:LogSettings: -- Debugging.use_dev_keys: false
+[  23.397948] Config <Info> common/settings.cpp:119:LogSettings: -- Debugging.extended_logging: false
+[  23.397949] Config <Info> common/settings.cpp:119:LogSettings: -- Debugging.use_debug_asserts: false
+[  23.397950] Config <Info> common/settings.cpp:119:LogSettings: -- Debugging.use_auto_stub: false
+[  23.397950] Config <Info> common/settings.cpp:119:LogSettings: -- Debugging.enable_all_controllers: false
+[  23.397951] Config <Info> common/settings.cpp:119:LogSettings: -- Debugging.perform_vulkan_check: true
+[  23.397952] Config <Info> common/settings.cpp:119:LogSettings: -- Debugging.disable_web_applet: true
+[  23.397953] Config <Info> common/settings.cpp:119:LogSettings: -- Debugging.gpu_log_vulkan_calls: true
+[  23.397954] Config <Info> common/settings.cpp:119:LogSettings: -- Debugging.gpu_log_memory_tracking: true
+[  23.397954] Config <Info> common/settings.cpp:119:LogSettings: -- Debugging.gpu_log_driver_debug: true
+[  23.397955] Config <Info> common/settings.cpp:119:LogSettings: -- Debugging.gpu_log_ring_buffer_size: 512
+[  23.397956] Config <Info> common/settings.cpp:119:LogSettings: -- Debugging.debug_knobs: 0
+[  23.397957] Config <Info> common/settings.cpp:119:LogSettings: -- Debugging.dump_guest_shaders: false
+[  23.397957] Config <Info> common/settings.cpp:119:LogSettings: -- Debugging.dump_macros: false
+[  23.397958] Config <Info> common/settings.cpp:119:LogSettings: -- Debugging.disable_macro_jit: false
+[  23.397959] Config <Info> common/settings.cpp:119:LogSettings: -- Debugging.disable_macro_hle: false
+[  23.397960] Config <Info> common/settings.cpp:119:LogSettings: -- Miscellaneous.log_filter: *:Info
+[  23.397960] Config <Info> common/settings.cpp:119:LogSettings: -- Miscellaneous.flush_line: false
+[  23.397961] Config <Info> common/settings.cpp:119:LogSettings: -- Miscellaneous.censor_username: true
+[  23.397962] Config <Info> common/settings.cpp:119:LogSettings: -- Miscellaneous.first_launch: true
+[  23.397963] Config <Info> common/settings.cpp:119:LogSettings: -- Network.network_interface: 
+[  23.397964] Config <Info> common/settings.cpp:119:LogSettings: -- Network.airplane_mode: true
+[  23.397964] Config <Info> common/settings.cpp:119:LogSettings: -- WebService.web_api_url: api.ynet-fun.xyz
+[  23.397965] Config <Info> common/settings.cpp:119:LogSettings: -- WebService.eden_username: Eglantine
+[  23.397966] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.disable_wgi_xinput: false
+[  23.397967] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.enable_raw_input: false
+[  23.397975] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.controller_navigation: true
+[  23.397976] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.enable_joycon_driver: true
+[  23.397977] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.enable_procon_driver: false
+[  23.397978] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.vibration_enabled: true
+[  23.397979] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.enable_accurate_vibrations: false
+[  23.397980] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.hd_rumble_enabled: true
+[  23.397981] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.renhdrum_available: false
+[  23.397981] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.hd_rumble_gain: 100
+[  23.397982] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.hd_rumble_low_boost: 0
+[  23.397983] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.hd_rumble_usb_interval_ms: 15
+[  23.397984] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.hd_rumble_envelope_5ms: true
+[  23.397985] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.hd_rumble_frequency_in_packet: true
+[  23.397985] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.hd_rumble_crisp_notes: true
+[  23.397986] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.hd_rumble_bluetooth_level: 3
+[  23.397987] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.hd_rumble_bt_after_input: true
+[  23.397988] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.hd_rumble_bt_fast: true
+[  23.397989] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.hd_rumble_bt_crisp_notes: true
+[  23.397989] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.hd_rumble_bt_mode: 0
+[  23.397990] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.hd_rumble_usb_no_queue: true
+[  23.397991] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.hd_rumble_frequency_both_bands: true
+[  23.397992] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.hd_rumble_usb_auto_slow: true
+[  23.397993] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.dualsense_hd_haptics: true
+[  23.397993] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.dualsense_speaker_volume: 60
+[  23.397994] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.dualsense_haptics_enabled: true
+[  23.397995] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.dualsense_haptics_volume: 100
+[  23.397996] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.dualsense_crisp_notes: true
+[  23.397997] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.xbox_rumble_enabled: true
+[  23.397997] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.xbox_motor_strength: 100
+[  23.397998] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.xbox_rumble_mode: 0
+[  23.397999] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.xbox_detail_mix: 50
+[  23.398000] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.xbox_hit_accents: 50
+[  23.398001] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.xbox_trigger_mix: 20
+[  23.398001] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.motion_enabled: true
+[  23.398002] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.udp_input_servers: 127.0.0.1:26760
+[  23.398003] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.enable_udp_controller: false
+[  23.398004] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.pause_tas_on_load: true
+[  23.398005] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.tas_enable: false
+[  23.398005] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.tas_loop: false
+[  23.398006] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.tas_show_recording_dialog: true
+[  23.398007] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.mouse_panning: false
+[  23.398016] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.mouse_panning_sensitivity: 50
+[  23.398016] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.mouse_enabled: false
+[  23.398017] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.mouse_panning_x_sensitivity: 50
+[  23.398018] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.mouse_panning_y_sensitivity: 50
+[  23.398019] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.mouse_panning_deadzone_counterweight: 20
+[  23.398020] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.mouse_panning_decay_strength: 18
+[  23.398020] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.mouse_panning_min_decay: 6
+[  23.398021] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.emulate_analog_keyboard: false
+[  23.398022] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.keyboard_enabled: false
+[  23.398023] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.debug_pad_enabled: false
+[  23.398024] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.touch_device: min_x:100,min_y:50,max_x:1800,max_y:850
+[  23.398025] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.touch_from_button_map: 0
+[  23.398025] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.enable_ring_controller: true
+[  23.398026] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.enable_ir_sensor: false
+[  23.398027] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.ir_sensor_device: auto
+[  23.398028] Config <Info> common/settings.cpp:119:LogSettings: -- Controls.random_amiibo_id: false
+[  23.398029] Config <Info> common/settings.cpp:119:LogSettings: -- LibraryApplet.cabinet_applet_mode: LLE
+[  23.398029] Config <Info> common/settings.cpp:119:LogSettings: -- LibraryApplet.controller_applet_mode: HLE
+[  23.398030] Config <Info> common/settings.cpp:119:LogSettings: -- LibraryApplet.data_erase_applet_mode: HLE
+[  23.398031] Config <Info> common/settings.cpp:119:LogSettings: -- LibraryApplet.error_applet_mode: LLE
+[  23.398032] Config <Info> common/settings.cpp:119:LogSettings: -- LibraryApplet.net_connect_applet_mode: LLE
+[  23.398033] Config <Info> common/settings.cpp:119:LogSettings: -- LibraryApplet.player_select_applet_mode: LLE
+[  23.398033] Config <Info> common/settings.cpp:119:LogSettings: -- LibraryApplet.swkbd_applet_mode: HLE
+[  23.398034] Config <Info> common/settings.cpp:119:LogSettings: -- LibraryApplet.mii_edit_applet_mode: LLE
+[  23.398035] Config <Info> common/settings.cpp:119:LogSettings: -- LibraryApplet.web_applet_mode: HLE
+[  23.398036] Config <Info> common/settings.cpp:119:LogSettings: -- LibraryApplet.shop_applet_mode: HLE
+[  23.398037] Config <Info> common/settings.cpp:119:LogSettings: -- LibraryApplet.photo_viewer_applet_mode: LLE
+[  23.398037] Config <Info> common/settings.cpp:119:LogSettings: -- LibraryApplet.offline_web_applet_mode: LLE
+[  23.398038] Config <Info> common/settings.cpp:119:LogSettings: -- LibraryApplet.login_share_applet_mode: HLE
+[  23.398039] Config <Info> common/settings.cpp:119:LogSettings: -- LibraryApplet.wifi_web_auth_applet_mode: HLE
+[  23.398040] Config <Info> common/settings.cpp:119:LogSettings: -- LibraryApplet.my_page_applet_mode: LLE
+[  23.398041] Config <Info> common/settings.cpp:119:LogSettings: -- LibraryApplet.enable_overlay: false
+[  23.398041] Config <Info> common/settings.cpp:119:LogSettings: -- Renderer.cold_hint_mode: WhenRamIsLow
+[  23.398043] Config <Info> common/settings.cpp:122:LogSettings: CacheDir: /Users/user/.cache/eglantine
+[  23.398055] Config <Info> common/settings.cpp:123:LogSettings: ConfigDir: /Users/user/.config/eglantine
+[  23.398057] Config <Info> common/settings.cpp:124:LogSettings: LoadDir: /Users/user/.local/share/eglantine/load
+[  23.398058] Config <Info> common/settings.cpp:125:LogSettings: NANDDir: /Users/user/.local/share/eglantine/nand
+[  23.398059] Config <Info> common/settings.cpp:126:LogSettings: SaveDir: /Users/user/.local/share/eglantine/nand
+[  23.398069] Config <Info> common/settings.cpp:127:LogSettings: SDMCDir: /Users/user/.local/share/eglantine/sdmc
+[  23.444030] Loader <Info> core/file_sys/program_metadata.cpp:52:Load: NPDM uses the Switch 2 ACID layout
+[  23.449828] Core <Info> core/core.cpp:387:Load: Switch 2 program: using the 12 GiB memory layout
+[  23.449833] Core <Info> core/core.cpp:404:Load: Guest counter frequency: 31250000 Hz
+[  23.449877] Debug <Critical> common/host_memory.cpp:597:operator(): ../../src/common/host_memory.cpp: assert page size 0x4000 is incompatible with 4K paging
+[  23.500151] HW.Memory <Critical> common/host_memory.cpp:646:Init: mmap failed: Undefined error: 0
+[  23.500171] HW.Memory <Warning> common/host_memory.cpp:804:HostMemory: Platform can support fastmem, but can't create it
+[  23.548760] Loader <Info> core/file_sys/program_metadata.cpp:52:Load: NPDM uses the Switch 2 ACID layout
+[  23.548770] Loader <Info> core/file_sys/patch_manager.cpp:280:PatchExeFS: Patching ExeFS for title_id=0400486024DEC000
+[  23.549000] Loader <Info> core/file_sys/patch_manager.cpp:398:PatchExeFSMods:     ExeFS: LayeredExeFS patches applied successfully
+[  23.549006] Loader <Info> core/file_sys/program_metadata.cpp:52:Load: NPDM uses the Switch 2 ACID layout
+[  24.401983] Loader <Info> core/file_sys/patch_manager.cpp:575:HasNSOPatch: Querying NSO patch existence for build_id=8E213F228D12C7B0F8C21C3CE81B95E214417369, name=rtld
+[  24.402429] Loader <Info> core/loader/nso.cpp:448:LoadModule: Module rtld loaded at 0x806cf000 (size 0x20000)
+[  24.508222] Loader <Info> core/file_sys/patch_manager.cpp:575:HasNSOPatch: Querying NSO patch existence for build_id=E0F3CCFAF50065AE4EA01EB5AEB13B1A45DA3348, name=main
+[  24.521611] Loader <Info> core/file_sys/patch_manager.cpp:472:PatchNSO: Patching NSO for name=main, build_id=E0F3CCFAF50065AE4EA01EB5AEB13B1A45DA3348
+[  24.530419] Loader <Info> core/file_sys/patch_manager.cpp:559:PatchNSO:     - Applying built-in patch "Max Resolution (built-in)" at main+0x805bd0
+[  24.530422] Loader <Info> core/file_sys/patch_manager.cpp:559:PatchNSO:     - Applying built-in patch "Real-time speed (built-in)" at main+0x3c461e0
+[  24.530423] Loader <Info> core/file_sys/patch_manager.cpp:559:PatchNSO:     - Applying built-in patch "Real-time speed (built-in)" at main+0x3c461e4
+[  24.530424] Loader <Info> core/file_sys/patch_manager.cpp:559:PatchNSO:     - Applying built-in patch "Real-time speed (built-in)" at main+0x3c461e8
+[  24.530424] Loader <Info> core/file_sys/patch_manager.cpp:559:PatchNSO:     - Applying built-in patch "Real-time speed (built-in)" at main+0x6e6cc4
+[  24.538366] Loader <Info> core/loader/nso.cpp:448:LoadModule: Module main loaded at 0x806ef000 (size 0x4ea0000)
+[  24.547951] Loader <Info> core/file_sys/patch_manager.cpp:575:HasNSOPatch: Querying NSO patch existence for build_id=B0110087A7B339EF74588D3BD0B4DD5D5C7ABD0F, name=subsdk0
+[  24.548072] Loader <Info> core/loader/nso.cpp:448:LoadModule: Module subsdk0 loaded at 0x8558f000 (size 0xe0000)
+[  24.557233] Loader <Info> core/file_sys/patch_manager.cpp:575:HasNSOPatch: Querying NSO patch existence for build_id=1643A838814F9C10C696F930ED681E7FA3FB9AF8, name=sdk
+[  24.557420] Loader <Info> core/loader/nso.cpp:448:LoadModule: Module sdk loaded at 0x8566f000 (size 0x1080000)
+[  24.557422] Loader <Info> core/loader/nso.cpp:482:LoadModule: [nvn] graphics path: emulated GPU (Graphics path setting: Emulated GPU)
+[  24.728600] Core <Info> core/core.cpp:439:Load: Loading The Legend of Zelda: Ocarina of Time (0400486024DEC000) ...
+[  24.734437] Render.Vulkan <Error> video_core/vulkan_common/vulkan_instance.cpp:39:AreExtensionsSupported: Required instance extension VK_KHR_portability_enumeration is not available
+[  24.734935] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1278:GetSuitability: Device doesn't support extension VK_EXT_conditional_rendering
+[  24.734936] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1278:GetSuitability: Device doesn't support extension VK_EXT_conservative_rasterization
+[  24.734937] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1278:GetSuitability: Device doesn't support extension VK_EXT_depth_bias_control
+[  24.734938] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1278:GetSuitability: Device doesn't support extension VK_EXT_depth_range_unrestricted
+[  24.734939] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1278:GetSuitability: Device doesn't support extension VK_EXT_extended_dynamic_state
+[  24.734940] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1278:GetSuitability: Device doesn't support extension VK_EXT_extended_dynamic_state2
+[  24.734940] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1278:GetSuitability: Device doesn't support extension VK_EXT_extended_dynamic_state3
+[  24.734941] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1278:GetSuitability: Device doesn't support extension VK_EXT_external_memory_host
+[  24.734942] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1278:GetSuitability: Device doesn't support extension VK_EXT_robustness2
+[  24.734943] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1278:GetSuitability: Device doesn't support extension VK_EXT_vertex_input_dynamic_state
+[  24.734943] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1278:GetSuitability: Device doesn't support extension VK_NV_geometry_shader_passthrough
+[  24.734944] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1278:GetSuitability: Device doesn't support extension VK_NV_viewport_array2
+[  24.734945] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1278:GetSuitability: Device doesn't support extension VK_NV_viewport_swizzle
+[  24.734947] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1367:GetSuitability: Device doesn't support feature customBorderColors
+[  24.734948] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1367:GetSuitability: Device doesn't support feature depthBiasControl
+[  24.734948] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1367:GetSuitability: Device doesn't support feature leastRepresentableValueForceUnormRepresentation
+[  24.734949] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1367:GetSuitability: Device doesn't support feature depthBiasExact
+[  24.734950] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1367:GetSuitability: Device doesn't support feature extendedDynamicState
+[  24.734950] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1367:GetSuitability: Device doesn't support feature indexTypeUint8
+[  24.734951] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1367:GetSuitability: Device doesn't support feature primitiveTopologyListRestart
+[  24.734952] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1367:GetSuitability: Device doesn't support feature nullDescriptor
+[  24.734952] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1367:GetSuitability: Device doesn't support feature transformFeedback
+[  24.734953] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1367:GetSuitability: Device doesn't support feature vertexInputDynamicState
+[  24.734954] Render.Vulkan <Error> video_core/vulkan_common/vulkan_device.cpp:1368:GetSuitability: Missing required feature geometryShader
+[  24.734966] Render.Vulkan <Error> video_core/vulkan_common/vulkan_device.cpp:1368:GetSuitability: Missing required feature shaderCullDistance
+[  24.734974] Render.Vulkan <Warning> video_core/vulkan_common/vulkan_device.cpp:466:RemoveExtensionFeatureIfUnsuitable: Removing features for unsuitable extension VK_KHR_robustness2
+[  24.734979] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1522:GetSuitability: Extended Dynamic State disabled by user setting, clearing all EDS features
+[  24.734982] Render.Vulkan <Warning> video_core/vulkan_common/vulkan_device.cpp:493:Device: Unsuitable driver - continuing anyways
+[  24.735029] Render.Vulkan <Warning> video_core/vulkan_common/vulkan_device.cpp:676:Device: MVK driver breaks when using more than 16 vertex attributes/bindings
+[  24.741305] Render.Vulkan <Info> video_core/gpu_logging/gpu_logging.cpp:128:Initialize: [GPU Logging] Initialized with level: All, driver: Unknown
+[  24.741529] Render.Vulkan <Error> video_core/renderer_vulkan/vk_swapchain_legacy.cpp:45:Swapchain: Initial swapchain creation failed at 3840x2160: VK_ERROR_OUT_OF_DATE_KHR
+[  24.741946] Render.Vulkan <Info> video_core/gpu_logging/gpu_logging.cpp:163:Shutdown: [GPU Logging] Shutdown complete
+[  24.742042] Render.Vulkan <Error> video_core/renderer_vulkan/renderer_vulkan.cpp:257:RendererVulkan: Vulkan initialization failed with error: VK_ERROR_OUT_OF_DATE_KHR
+[  24.742114] HW.GPU <Error> video_core/video_core.cpp:63:CreateGPU: Failed to initialize GPU: Vulkan initialization error VK_ERROR_OUT_OF_DATE_KHR
+[  24.742724] Core <Critical> core/core.cpp:453:Load: Failed to initialize system (Error 5)!
